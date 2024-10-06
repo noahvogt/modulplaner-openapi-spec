@@ -1,0 +1,39 @@
+openapi: 3.1.0
+info:
+  title: Modulplaner OpenAPI
+  version: 1.0.0
+  contact:
+    email: sean@black-burn.ch
+  description: >
+    OpenAPI documentation of the modulplaner API
+  license:
+    name: MPL 2.0
+    url: https://www.mozilla.org/en-US/MPL/2.0/
+
+servers:
+  - url: http://localhost:8080
+    description: localhost
+
+paths:
+  /data/semester-versions.json:
+    $ref: ./paths/semester-versions.yaml
+  /data/modules.json:
+    $ref: ./paths/modules.yaml
+  /data/lecturers.json:
+    $ref: ./paths/lecturers.yaml
+  /data/module-history.json:
+    $ref: ./paths/module-history.yaml
+  /data/changelog.html:
+    $ref: ./paths/changelog-html.yaml
+  /data/{semester}/config.json:
+    $ref: ./paths/{semester}/config.yaml
+  /data/{semester}/changes.json:
+    $ref: ./paths/{semester}/changes.yaml
+  /data/{semester}/blockclasses.json:
+    $ref: ./paths/{semester}/blockclasses.yaml
+  /data/{semester}/{version}/classes.json:
+    $ref: ./paths/{semester}/{version}/classes.yaml
+  /data/{semester}/{version}/config.json:
+    $ref: ./paths/{semester}/{version}/config.yaml
+  /data/{semester}/{version}/klassen.pdf:
+    $ref: ./paths/{semester}/{version}/klassen-pdf.yaml

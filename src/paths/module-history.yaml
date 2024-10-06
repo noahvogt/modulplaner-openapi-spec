@@ -1,0 +1,10 @@
+get:
+  operationId: GetModuleHistory
+  summary: >-
+    A list of all the lecturers.
+  security: []
+  tags:
+    - Modules
+  responses:
+    "200":
+      $ref: ../components/responses/module-history-200.yaml

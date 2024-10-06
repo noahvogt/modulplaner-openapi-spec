@@ -1,0 +1,13 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 1.1.0
+_src_path: ssh://git@git.snas.black-burn.ch:43057/templates/copier-openapi.git
+author: Sean Blackburn
+ci: actions
+summary: OpenAPI documentation of the modulplaner API
+email: sean@black-burn.ch
+has_dockerfile: false
+license: mpl2_0
+project_name: Modulplaner OpenAPI
+repo_location: forgejo
+use_renovate: false
+use_semantic_release: true

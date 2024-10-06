@@ -1,0 +1,17 @@
+type: string
+description: Various types of teaching types/locations
+oneOf:
+  - title: On Site
+    const: on_site
+    description: Only taught on site
+  - title: Online
+    const: online
+    description: Exclusively taught online
+  - title: Blockmodule
+    const: blockmodule
+    description: |
+      A module that is taught in a single block over the span of a few weeks, not the
+      entire semester.
+  - title: Hybrid
+    const: hybrid
+    description: Both on site and online

@@ -1,0 +1,9 @@
+description: OK
+content:
+  application/json:
+    schema:
+      type: array
+      items:
+        $ref: ../../schemas/{semester}/change.yaml
+    example:
+      $ref: ../../examples/{semester}/changes.yaml

@@ -1,0 +1,4 @@
+name: Release action
+on: [release]
+
+jobs:

@@ -1,0 +1,21 @@
+type: object
+description: Version specific configurations/additional information
+properties:
+  pdf_version:
+    description: Version name of the PDF
+    type: string
+    example: "einschreiben / HS_24_einschr_3"
+  export_date:
+    description: The date, when the version of this plan was released.
+    format: dd.mm.yyyy HH:MM:SS
+    type: string
+    example: "17.06.2024 15:07:00"
+  parse_date:
+    description: The date, when the version of this plan was parsed.
+    format: dd.mm.yyyy HH:MM:SS
+    type: string
+    example: "04.10.2024 17:45:10"
+required:
+  - pdf_version
+  - export_date
+  - parse_date

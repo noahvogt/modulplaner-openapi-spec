@@ -1,0 +1,8 @@
+# redocly config: https://redocly.com/docs/cli/commands/lint/#custom-configuration-file
+extends:
+  - recommended
+
+rules:
+  # operation-summary: off
+  operation-4xx-response: off
+  no-server-example.com: off

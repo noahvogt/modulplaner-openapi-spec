@@ -1,0 +1,10 @@
+type: object
+description: Semester configuration / additional information
+properties:
+  blockclass_file:
+    description: Relative path to the blockclass file
+    type:
+      - string
+      - "null"
+required:
+  - blockclass_file

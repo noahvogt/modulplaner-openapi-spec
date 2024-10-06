@@ -1,0 +1,37 @@
+- short: aet1
+  name: "Allgemeine Elektrotechnik 1 "
+  for_degrees:
+    - Elektro- und Informationstechnik
+    - Systemtechnik
+  module_id: 6007771
+  module_ids:
+    - 6007771
+  ects: 3
+  marks:
+    - HN
+    - MSP
+    - SE
+  cat: Fachausbildung
+  sub_cat: Fachgrundlagen
+  dependencies:
+    de:
+      - an1
+    en: []
+  enablingModules:
+    de:
+      - aet2
+      - msee
+    en: []
+- short: ast1
+  name: "Analoge Schaltungstechnik 1 "
+  for_degrees: null
+  module_id: null
+  module_ids: null
+  ects: null
+  marks: null
+  cat: null
+  sub_cat: null
+  dependencies: {}
+  enablingModules:
+    de: []
+    en: []

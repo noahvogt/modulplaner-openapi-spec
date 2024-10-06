@@ -1,0 +1,10 @@
+get:
+  operationId: GetHTMLChangelog
+  summary: >-
+    HTML Changelog of the modulplaner frontend
+  security: []
+  tags:
+    - Changelog
+  responses:
+    "200":
+      $ref: ../components/responses/changelog-html-200.yaml

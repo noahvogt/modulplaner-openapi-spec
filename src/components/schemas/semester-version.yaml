@@ -1,0 +1,16 @@
+type: object
+description: Single semester and all of its versions
+properties:
+  semester:
+    description: Name of the semester
+    type: string
+    example: "24HS"
+  versions:
+    description: The different versions available for this semester
+    type: array
+    items:
+      type: string
+      example: "einschr_1"
+required:
+  - semester
+  - versions

@@ -1,0 +1,18 @@
+type: integer
+format: int8
+description: The various weekdays
+oneOf:
+  - title: Monday
+    const: 0
+  - title: Tuesday
+    const: 1
+  - title: Wednesday
+    const: 2
+  - title: Thursday
+    const: 3
+  - title: Friday
+    const: 4
+  - title: Saturday
+    const: 5
+  - title: Sunday
+    const: 6

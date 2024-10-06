@@ -1,0 +1,56 @@
+version: "0.2"
+allowCompoundWords: false
+ignorePaths:
+  - "*.svg"
+  - .pre-commit-config.yaml
+  - .vscode/*
+  - .gitignore
+  - cspell.config.yaml
+  - .copier-answers.yml
+  - "*.svg"
+  - .forgejo/*
+  - .releaserc.yaml
+  - CHANGELOG.md
+dictionaryDefinitions: []
+ignoreWords: []
+dictionaries: []
+import:
+  - "@cspell/dict-de-ch/cspell-ext.json"
+  - "@cspell/dict-en-gb/cspell-ext.json"
+words:
+  - afana
+  - alges
+  - Bharath
+  - blockclass
+  - blockclasses
+  - Ceng
+  - Dunyasha
+  - ects
+  - edea
+  - einschr
+  - elmag
+  - firstname
+  - forgejo
+  - Gaus
+  - gitea
+  - hfta
+  - Initialversion
+  - klassen
+  - korr
+  - kryg
+  - lalg
+  - mgli
+  - Modulplaner OpenAPI
+  - modulplaner_openapi
+  - msee
+  - openapi
+  - prov
+  - rabh
+  - Racquel
+  - redocly
+  - rudu
+  - Ruuben
+  - Schaltungstechnik
+  - sean
+  - snas
+  - swaggerapi

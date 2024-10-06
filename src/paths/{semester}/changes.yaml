@@ -1,0 +1,12 @@
+get:
+  operationId: GetSemesterChanges
+  summary: >-
+    A list of all changes between the versions of this semester.
+  security: []
+  tags:
+    - Semester
+  parameters:
+    - $ref: ../../components/parameters/semester.yaml
+  responses:
+    "200":
+      $ref: ../../components/responses/{semester}/changes-200.yaml

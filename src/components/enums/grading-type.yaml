@@ -1,0 +1,12 @@
+description: Types of grading
+type: string
+oneOf:
+  - title: HN
+    const: HN
+    description: TODO
+  - title: MSP
+    const: MSP
+    description: Final Exam
+  - title: SE
+    const: SE
+    description: TODO

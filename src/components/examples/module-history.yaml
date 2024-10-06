@@ -1,0 +1,45 @@
+aet1:
+  - semester: 24HS
+    version: einschr_3
+    weekday: 0
+    class: 1Ea
+    from: 29700
+    to: 39600
+    lecturers:
+      - Gaus
+    teaching_type: on_site
+    rooms:
+      - "1.331"
+    pages:
+      - 3
+      - 5
+    id: 1Ea-aet1-0-29700-39600
+afana:
+  - semester: 12HS
+    version: korr_8
+    weekday: 1
+    class: 1Ia
+    from: 45900
+    to: 54600
+    lecturers:
+      - Syn
+    teaching_type: on_site
+    rooms:
+      - "4.417"
+    pages:
+      - 3
+    id: 1Ia-afana-1-45900-54600
+  - semester: 12HS
+    version: korr_8
+    weekday: 1
+    class: 1Ib
+    from: 33000
+    to: 42300
+    lecturers:
+      - Syn
+    teaching_type: on_site
+    rooms:
+      - "4.427"
+    pages:
+      - 4
+    id: 1Ib-afana-1-33000-42300

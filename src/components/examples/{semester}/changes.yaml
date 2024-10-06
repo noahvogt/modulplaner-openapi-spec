@@ -1,0 +1,34 @@
+- name: prov_5
+  changes: <p>Initialversion</p>
+- name: einschr_1
+  changes: >-
+    <p>Seit der letzten Version hat's neben diversen Raum- und
+    Dozierenden-Änderungen folgende Anpassungen gegeben:</p>
+
+    <p><strong>Verschiebung / Änderungen:</strong>
+      <ul>
+        <li>wus 1Ea</li>
+        <li>aet1 1Eb</li>
+        <li>glaL1 1Eb</li>
+        <li>oop1 1Eb</li>
+        <li>hfta 5Ea</li>
+        <li>kryg 5Ea</li>
+        <li>edea 5iCbb</li>
+        <li>an1 1Ma</li>
+        <li>lalg1 1Ma</li>
+        <li>an1 1Mb</li>
+        <li>lalg1 1Mb</li>
+        <li>pro4M 5Mbb</li>
+        <li>eltM 3Mb</li>
+        <li>elmag 3Mb</li>
+        <li>dglM 3Mb</li>
+      </ul>
+    </p>
+
+    <p><strong>Streichung von:</strong>
+    <ul><li>mgli 1iCeng</li></ul>
+    </p>
+- name: korr_1
+  changes: <p>Keine Angaben</p>
+- name: korr_2
+  changes: <p>Keine Angaben</p>

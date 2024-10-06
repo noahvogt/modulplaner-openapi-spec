@@ -1,0 +1,26 @@
+- weekday: null
+  from: 0
+  to: 0
+  class: 5Me
+  name: aem
+  rooms: []
+  teachers: []
+  teaching_type: blockmodule
+  pages:
+    - 1
+  degree_prg: Maschinenbau
+  part_of_other_classes: []
+  id: 5Me-aem-b
+- weekday: null
+  from: 0
+  to: 0
+  class: 7KGb
+  name: alges
+  rooms: []
+  teachers: []
+  teaching_type: blockmodule
+  pages:
+    - 1
+  degree_prg: Kontext GSW
+  part_of_other_classes: []
+  id: 7KGb-alges-b

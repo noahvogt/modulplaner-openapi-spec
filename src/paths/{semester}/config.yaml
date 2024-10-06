@@ -1,0 +1,12 @@
+get:
+  operationId: GetSemesterConfig
+  summary: >-
+    Configuration / additional information for this semester.
+  security: []
+  tags:
+    - Semester
+  parameters:
+    - $ref: ../../components/parameters/semester.yaml
+  responses:
+    "200":
+      $ref: ../../components/responses/{semester}/semester-config-200.yaml

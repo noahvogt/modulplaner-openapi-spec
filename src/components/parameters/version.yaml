@@ -1,0 +1,7 @@
+name: version
+in: path
+description: Semester version
+required: true
+schema:
+  type: string
+  summary: Name of the version. To fetch the latest version, use `latest`

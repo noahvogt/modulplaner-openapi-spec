@@ -1,0 +1,30 @@
+- weekday: 0
+  from: 29700
+  to: 64800
+  class: 1Da
+  name: dummy
+  rooms:
+    - 5.3B51
+  teachers:
+    - Cur
+  teaching_type: on_site
+  pages:
+    - 1
+  degree_prg: Data Science
+  part_of_other_classes: []
+  id: 1Da-dummy-0-29700-64800
+- weekday: 1
+  from: 29700
+  to: 36000
+  class: 1Da
+  name: eda
+  rooms:
+    - 5.3B51
+  teachers:
+    - Ped
+  teaching_type: on_site
+  pages:
+    - 1
+  degree_prg: Data Science
+  part_of_other_classes: []
+  id: 1Da-eda-1-29700-36000
