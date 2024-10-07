@@ -1,0 +1,7 @@
+description: OK
+content:
+  application/json:
+    schema:
+      $ref: ../../../../schemas/api/module.yaml
+    example:
+      $ref: ../../../../examples/api/modules/{module}/index.yaml

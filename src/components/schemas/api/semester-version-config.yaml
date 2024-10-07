@@ -1,0 +1,64 @@
+type: object
+description: Version specific configurations/additional information
+properties:
+  semester:
+    description: Name of the semester
+    type: string
+    example: HS24
+  version:
+    description: Version of the plan
+    type: string
+    example: einschr_3
+  export_date:
+    description: The date, when the version of this plan was released.
+    format: dd.mm.yyyy HH:MM:SS
+    type: string
+    example: "17.06.2024 15:07:00"
+  parse_date:
+    description: The date, when the version of this plan was parsed.
+    format: dd.mm.yyyy HH:MM:SS
+    type: string
+    example: "04.10.2024 17:45:10"
+  additional_files:
+    type: array
+    items:
+      type: object
+      properties:
+        title:
+          type: string
+          description: Display title of the file
+        file:
+          type: string
+          description: The file link / name
+        file_type:
+          type: string
+          description: Type of file
+          oneOf:
+            - title: Plan
+              const: plan
+              description: The main planning file / original data source
+            - title: Blockmodules
+              const: blockmodules
+              description: A blockmodules file / data source
+            - title: Other
+              const: other
+              description: Any other kind of file that is relevant for planning
+        endpoint_type:
+          type: string
+          description: From which endpoint can the file be fetched form
+          oneOf:
+            - title: Internal Semester Version file
+              const: internal_semester_version
+            - title: External link
+              const: external_link
+      required:
+        - title
+        - file
+        - file_type
+        - endpoint_type
+required:
+  - semester
+  - version
+  - export_date
+  - parse_date
+  - additional_files

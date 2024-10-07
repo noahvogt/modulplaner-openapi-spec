@@ -1,0 +1,12 @@
+get:
+  operationId: GetModuleHistory
+  summary: >-
+    History of a single module
+  security: []
+  parameters:
+    - $ref: ../../../../components/parameters/module.yaml
+  tags:
+    - Modules
+  responses:
+    "200":
+      $ref: ../../../../components/responses/api/modules/{module}/history-get-200.yaml

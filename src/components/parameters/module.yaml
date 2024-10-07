@@ -1,0 +1,7 @@
+name: module
+in: path
+description: Module name
+required: true
+schema:
+  type: string
+  summary: Name of the module we want to get more specific information of.

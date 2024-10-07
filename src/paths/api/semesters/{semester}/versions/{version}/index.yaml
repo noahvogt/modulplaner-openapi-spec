@@ -1,0 +1,13 @@
+get:
+  operationId: GetSemesterVersionConfig
+  summary: >-
+    Configuration/additional information for this semester/version.
+  security: []
+  tags:
+    - Semester Version
+  parameters:
+    - $ref: ../../../../../../components/parameters/semester.yaml
+    - $ref: ../../../../../../components/parameters/version.yaml
+  responses:
+    "200":
+      $ref: ../../../../../../components/responses/api/semesters/{semester}/versions/{version}/index-get-200.yaml

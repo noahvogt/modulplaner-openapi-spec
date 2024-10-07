@@ -1,0 +1,24 @@
+short: aet1
+name: "Allgemeine Elektrotechnik 1 "
+for_degrees:
+  - Elektro- und Informationstechnik
+  - Systemtechnik
+module_pk: 6007771
+module_related_pk:
+  - 6007771
+ects: 3
+marks:
+  - HN
+  - MSP
+  - SE
+cat: Fachausbildung
+sub_cat: Fachgrundlagen
+dependencies:
+  de:
+    - an1
+  en: []
+enabling_modules:
+  de:
+    - aet2
+    - msee
+  en: []

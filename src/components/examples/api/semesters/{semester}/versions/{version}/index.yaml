@@ -1,0 +1,17 @@
+semester: HS24
+version: einschr_3
+export_date: 17.06.2024 15:07:00
+parse_date: 04.10.2024 17:45:10
+additional_files:
+  - title: Classes.pdf
+    file: Classes_HS24_einschr_3.pdf
+    file_type: plan
+    endpoint_type: internal_semester_version
+  - title: Lecturers.pdf
+    file: Lecturers_HS24_einschr_3.pdf
+    file_type: other
+    endpoint_type: internal_semester_version
+  - title: Something interesting
+    file: https://example.com
+    file_type: other
+    endpoint_type: external_link
