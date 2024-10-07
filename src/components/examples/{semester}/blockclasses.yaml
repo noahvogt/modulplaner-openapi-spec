@@ -4,7 +4,7 @@
   class: 5Me
   name: aem
   rooms: []
-  teachers: []
+  lecturers: []
   teaching_type: blockmodule
   pages:
     - 1
@@ -17,7 +17,7 @@
   class: 7KGb
   name: alges
   rooms: []
-  teachers: []
+  lecturers: []
   teaching_type: blockmodule
   pages:
     - 1

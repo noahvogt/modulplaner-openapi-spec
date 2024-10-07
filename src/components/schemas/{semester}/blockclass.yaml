@@ -23,7 +23,7 @@ properties:
     type: array
     items:
       type: string
-  teachers:
+  lecturers:
     description: The lecturers names that are teaching this module
     type: array
     items:
@@ -55,7 +55,7 @@ required:
   - class
   - name
   - rooms
-  - teachers
+  - lecturers
   - teaching_type
   - pages
   - degree_prg

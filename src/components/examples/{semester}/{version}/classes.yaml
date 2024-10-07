@@ -5,7 +5,7 @@
   name: dummy
   rooms:
     - 5.3B51
-  teachers:
+  lecturers:
     - Cur
   teaching_type: on_site
   pages:
@@ -20,7 +20,7 @@
   name: eda
   rooms:
     - 5.3B51
-  teachers:
+  lecturers:
     - Ped
   teaching_type: on_site
   pages:
