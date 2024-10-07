@@ -57,7 +57,7 @@ properties:
     description: |
       What dependencies are required to be able to participate in this module.
     $ref: ./module-dependency.yaml
-  enablingModules:
+  enabling_modules:
     description: |
       List of modules, that can be attended, after the completion of this module.
     $ref: ./module-dependency.yaml
@@ -72,4 +72,4 @@ required:
   - cat
   - sub_cat
   - dependencies
-  - enablingModules
+  - enabling_modules
