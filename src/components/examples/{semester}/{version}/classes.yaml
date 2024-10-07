@@ -12,7 +12,7 @@
     - 1
   degree_prg: Data Science
   part_of_other_classes: []
-  id: 1Da-dummy-0-29700-64800
+  pk: 1Da-dummy-0-29700-64800
 - weekday: 1
   from: 29700
   to: 36000
@@ -27,4 +27,4 @@
     - 1
   degree_prg: Data Science
   part_of_other_classes: []
-  id: 1Da-eda-1-29700-36000
+  pk: 1Da-eda-1-29700-36000

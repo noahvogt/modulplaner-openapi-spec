@@ -45,7 +45,7 @@ additionalProperties:
         items:
           type: integer
           format: int16
-      id:
+      pk:
         description: A unique ID for this module and the time it is taught
         type: string
     required:
@@ -59,4 +59,4 @@ additionalProperties:
       - teaching_type
       - rooms
       - pages
-      - id
+      - pk

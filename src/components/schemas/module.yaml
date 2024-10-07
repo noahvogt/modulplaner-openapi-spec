@@ -14,12 +14,12 @@ properties:
       - "null"
     items:
       type: string
-  module_id:
+  module_pk:
     description: The unique module ID number.
     type:
       - number
       - "null"
-  module_ids:
+  module_related_pk:
     description: TODO
     type:
       - array
@@ -65,8 +65,8 @@ required:
   - short
   - name
   - for_degrees
-  - module_id
-  - module_ids
+  - module_pk
+  - module_related_pk
   - ects
   - marks
   - cat

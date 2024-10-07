@@ -45,7 +45,7 @@ properties:
     type: array
     items:
       type: string
-  id:
+  pk:
     description: Unique identifier for this blockmodule
     type: string
 required:
@@ -60,4 +60,4 @@ required:
   - pages
   - degree_prg
   - part_of_other_classes
-  - id
+  - pk

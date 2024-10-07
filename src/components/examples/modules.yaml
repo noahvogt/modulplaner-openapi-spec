@@ -3,8 +3,8 @@
   for_degrees:
     - Elektro- und Informationstechnik
     - Systemtechnik
-  module_id: 6007771
-  module_ids:
+  module_pk: 6007771
+  module_related_pk:
     - 6007771
   ects: 3
   marks:
@@ -25,8 +25,8 @@
 - short: ast1
   name: "Analoge Schaltungstechnik 1 "
   for_degrees: null
-  module_id: null
-  module_ids: null
+  module_pk: null
+  module_related_pk: null
   ects: null
   marks: null
   cat: null

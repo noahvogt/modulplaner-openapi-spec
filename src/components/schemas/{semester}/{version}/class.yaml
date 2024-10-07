@@ -44,7 +44,7 @@ properties:
     type: array
     items:
       type: string
-  id:
+  pk:
     description: A unique ID for this module and the time it is taught
     type: string
 required:
@@ -59,4 +59,4 @@ required:
   - pages
   - degree_prg
   - part_of_other_classes
-  - id
+  - pk
