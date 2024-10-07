@@ -8,7 +8,7 @@ ignorePaths:
   - cspell.config.yaml
   - .copier-answers.yml
   - "*.svg"
-  - .forgejo/*
+  - .woodpecker/*
   - .releaserc.yaml
   - CHANGELOG.md
 dictionaryDefinitions: []
