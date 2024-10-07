@@ -7,11 +7,6 @@ oneOf:
   - title: Online
     const: online
     description: Exclusively taught online
-  - title: Blockmodule
-    const: blockmodule
-    description: |
-      A module that is taught in a single block over the span of a few weeks, not the
-      entire semester.
   - title: Hybrid
     const: hybrid
     description: Both on site and online

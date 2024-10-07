@@ -8,6 +8,7 @@
   lecturers:
     - Cur
   teaching_type: on_site
+  module_execution_method: semester_weekly
   pages:
     - 1
   degree_prg: Data Science
@@ -23,6 +24,7 @@
   lecturers:
     - Ped
   teaching_type: on_site
+  module_execution_method: semester_weekly
   pages:
     - 1
   degree_prg: Data Science

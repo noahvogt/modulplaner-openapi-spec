@@ -15,7 +15,13 @@ properties:
     format: dd.mm.yyyy HH:MM:SS
     type: string
     example: "04.10.2024 17:45:10"
+  blockmodule_file:
+    description: Name of the blockmodule file
+    type:
+      - string
+      - "null"
 required:
   - pdf_version
   - export_date
   - parse_date
+  - blockmodule_file

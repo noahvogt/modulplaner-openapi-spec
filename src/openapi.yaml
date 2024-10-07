@@ -23,12 +23,8 @@ paths:
     $ref: ./paths/lecturers.yaml
   /api/module-history:
     $ref: ./paths/module-history.yaml
-  /api/{semester}/config:
-    $ref: ./paths/{semester}/config.yaml
   /api/{semester}/changes:
     $ref: ./paths/{semester}/changes.yaml
-  /api/{semester}/blockclasses:
-    $ref: ./paths/{semester}/blockclasses.yaml
   /api/{semester}/{version}/classes:
     $ref: ./paths/{semester}/{version}/classes.yaml
   /api/{semester}/{version}/config:

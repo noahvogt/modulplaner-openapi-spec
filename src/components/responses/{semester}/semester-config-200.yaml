@@ -1,7 +1,0 @@
-description: OK
-content:
-  application/json:
-    schema:
-      $ref: ../../schemas/{semester}/semester-config.yaml
-    example:
-      $ref: ../../examples/{semester}/config.yaml
