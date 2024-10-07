@@ -1,0 +1,6 @@
+type: object
+description: An application/User error
+properties:
+  error:
+    type: string
+    description: Further information about the error that occurred.

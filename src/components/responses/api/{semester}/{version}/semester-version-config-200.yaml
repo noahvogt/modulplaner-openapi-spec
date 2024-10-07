@@ -1,0 +1,7 @@
+description: OK
+content:
+  application/json:
+    schema:
+      $ref: ../../../../schemas/api/{semester}/{version}/semester-version-config.yaml
+    example:
+      $ref: ../../../../examples/api/{semester}/{version}/config.yaml

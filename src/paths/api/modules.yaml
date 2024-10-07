@@ -1,0 +1,10 @@
+get:
+  operationId: GetModules
+  summary: >-
+    All available modules and additional information.
+  security: []
+  tags:
+    - Modules
+  responses:
+    "200":
+      $ref: ../../components/responses/api/modules-200.yaml

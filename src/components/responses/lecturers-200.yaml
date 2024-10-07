@@ -1,9 +1,0 @@
-description: OK
-content:
-  application/json:
-    schema:
-      type: array
-      items:
-        $ref: ../schemas/lecturer.yaml
-    example:
-      $ref: ../examples/lecturers.yaml

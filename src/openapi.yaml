@@ -16,21 +16,21 @@ servers:
 
 paths:
   /api/semester-versions:
-    $ref: ./paths/semester-versions.yaml
+    $ref: ./paths/api/semester-versions.yaml
   /api/modules:
-    $ref: ./paths/modules.yaml
+    $ref: ./paths/api/modules.yaml
   /api/lecturers:
-    $ref: ./paths/lecturers.yaml
+    $ref: ./paths/api/lecturers.yaml
   /api/module-history:
-    $ref: ./paths/module-history.yaml
+    $ref: ./paths/api/module-history.yaml
   /api/{semester}/changes:
-    $ref: ./paths/{semester}/changes.yaml
+    $ref: ./paths/api/{semester}/changes.yaml
   /api/{semester}/{version}/classes:
-    $ref: ./paths/{semester}/{version}/classes.yaml
+    $ref: ./paths/api/{semester}/{version}/classes.yaml
   /api/{semester}/{version}/config:
-    $ref: ./paths/{semester}/{version}/config.yaml
+    $ref: ./paths/api/{semester}/{version}/config.yaml
 
   /assets/changelog.html:
-    $ref: ./paths/changelog-html.yaml
-  /assets/{semester}/{version}/klassen.pdf:
-    $ref: ./paths/{semester}/{version}/klassen-pdf.yaml
+    $ref: ./paths/assets/changelog-html.yaml
+  /assets/{semester}/{version}/{file}:
+    $ref: ./paths/assets/{semester}/{version}/file.yaml

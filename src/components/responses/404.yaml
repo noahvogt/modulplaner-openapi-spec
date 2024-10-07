@@ -1,0 +1,7 @@
+description: OK
+content:
+  application/json:
+    schema:
+      $ref: ../schemas/error.yaml
+    example:
+      $ref: ../examples/404.yaml
