@@ -15,25 +15,25 @@ servers:
     description: localhost
 
 paths:
-  /api/semester-versions.json:
+  /api/semester-versions:
     $ref: ./paths/semester-versions.yaml
-  /api/modules.json:
+  /api/modules:
     $ref: ./paths/modules.yaml
-  /api/lecturers.json:
+  /api/lecturers:
     $ref: ./paths/lecturers.yaml
-  /api/module-history.json:
+  /api/module-history:
     $ref: ./paths/module-history.yaml
   /api/changelog.html:
     $ref: ./paths/changelog-html.yaml
-  /api/{semester}/config.json:
+  /api/{semester}/config:
     $ref: ./paths/{semester}/config.yaml
-  /api/{semester}/changes.json:
+  /api/{semester}/changes:
     $ref: ./paths/{semester}/changes.yaml
-  /api/{semester}/blockclasses.json:
+  /api/{semester}/blockclasses:
     $ref: ./paths/{semester}/blockclasses.yaml
-  /api/{semester}/{version}/classes.json:
+  /api/{semester}/{version}/classes:
     $ref: ./paths/{semester}/{version}/classes.yaml
-  /api/{semester}/{version}/config.json:
+  /api/{semester}/{version}/config:
     $ref: ./paths/{semester}/{version}/config.yaml
   /api/{semester}/{version}/klassen.pdf:
     $ref: ./paths/{semester}/{version}/klassen-pdf.yaml
