@@ -5,7 +5,8 @@ get:
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
-  security: []
+  security:
+    - authRequired: []
   tags:
     - Me/Favourites
   responses:
@@ -22,7 +23,8 @@ post:
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
-  security: []
+  security:
+    - authRequired: []
   tags:
     - Me/Favourites
   requestBody:

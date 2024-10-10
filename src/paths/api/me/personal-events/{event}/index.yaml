@@ -5,7 +5,8 @@ get:
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
-  security: []
+  security:
+    - authRequired: []
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:
@@ -25,7 +26,8 @@ put:
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
-  security: []
+  security:
+    - authRequired: []
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:
@@ -51,7 +53,8 @@ delete:
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
-  security: []
+  security:
+    - authRequired: []
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:

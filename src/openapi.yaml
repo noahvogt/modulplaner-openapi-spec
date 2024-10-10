@@ -10,6 +10,12 @@ info:
     name: MPL 2.0
     url: https://www.mozilla.org/en-US/MPL/2.0/
 
+components:
+  securitySchemes:
+    authRequired:
+      type: http
+      scheme: bearer
+
 servers:
   - url: http://localhost:8080
     description: localhost

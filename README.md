@@ -2,6 +2,23 @@
 
 OpenAPI documentation of the modulplaner API
 
+
+## Optional endpoints
+
+This OpenAPI spec contains some "optional" endpoints. This is down to the fact, that the
+module planner can be used on a static website, or also be integrated into a server that
+is connected to a database.
+
+When the Modulplaner is set to be hosted on a static site, the endpoints marked with
+`[OPTIONAL]` can not be reached.
+
+
+## Authentication
+
+The defined authentication can be exchanged for any valid authentication. The spec only
+represents which endpoints should require authentication when implementing a server.
+
+
 ## Definitions
 
 - `Module`:  A specific unit or component of a broader course of study. It focuses on a
