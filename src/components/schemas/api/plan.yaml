@@ -1,0 +1,24 @@
+description: A single plan of a student
+type: object
+properties:
+  pk:
+    $ref: ../common/pk.yaml
+  version_pk:
+    $ref: ../relations/term-version.yaml
+  name:
+    description: A memorable name for this plan
+    type: string
+  description:
+    description: An additional description / notes for this plan
+    type:
+      - string
+      - "null"
+    default: null
+  selected_lecture_series:
+    type: array
+    items:
+      $ref: ../relations/lecture-series.yaml
+required:
+  - version_pk
+  - name
+  - selected_lecture_series

@@ -1,8 +1,6 @@
 name: favourite
 in: path
-description: Favourite
+description: Favourite PK
 required: true
 schema:
-  type: integer
-  format: u32
-  summary: PK of a favourite
+  $ref: ../schemas/common/pk.yaml

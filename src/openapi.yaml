@@ -66,5 +66,7 @@ paths:
   /me/favourites/{favourite}:
     $ref: ./paths/api/me/favourites/{favourite}/index.yaml
 
-  # /me/plans:
-  #   $ref: ./paths/api/me/plans.yaml
+  /me/plans:
+    $ref: ./paths/api/me/plans/index.yaml
+  /me/plans/{plan}:
+    $ref: ./paths/api/me/plans/{plan}/index.yaml

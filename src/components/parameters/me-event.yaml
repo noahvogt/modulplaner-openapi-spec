@@ -1,8 +1,6 @@
 name: event
 in: path
-description: Event
+description: Event PK
 required: true
 schema:
-  type: integer
-  format: u32
-  summary: PK of an event
+  $ref: ../schemas/common/pk.yaml

@@ -1,0 +1,6 @@
+name: plan
+in: path
+description: Plan PK
+required: true
+schema:
+  $ref: ../schemas/common/pk.yaml

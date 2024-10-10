@@ -1,7 +1,7 @@
 get:
   operationId: GetFavourites
   summary: >-
-    Get a list of favourites. [OPTIONAL]
+    Get a list of personal favourites. [OPTIONAL]
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
@@ -19,7 +19,7 @@ get:
 post:
   operationId: PostFavourites
   summary: >-
-    Create a new favourite. [OPTIONAL]
+    Create a new personal favourite. [OPTIONAL]
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!

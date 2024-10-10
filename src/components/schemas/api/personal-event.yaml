@@ -13,13 +13,13 @@ properties:
     type:
       - string
       - "null"
-    default: "null"
+    default: null
   description:
     description: Any additional information / descriptions the user might want to add
     type:
       - string
       - "null"
-    default: "null"
+    default: null
   travel_time_before:
     description: How long we need to travel to get to our private event (in seconds)
     type: integer
