@@ -1,0 +1,10 @@
+description: OK
+content:
+  application/json:
+    schema:
+      type: array
+      items:
+        $ref: ../../../schemas/api/me.yaml
+    # TODO
+    # example:
+    #   $ref: ../../../examples/api/me/index.yaml

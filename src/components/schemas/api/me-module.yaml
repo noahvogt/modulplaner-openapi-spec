@@ -1,0 +1,20 @@
+type: object
+description: A simplified module that is tailored to the `/me` endpoints
+properties:
+  module_pk:
+    type: number
+    format: i32
+    description: The module
+    example: an1
+  ects:
+    type: number
+    format: f32
+    description: How many ects were awarded
+  mark:
+    type: number
+    format: f32
+    description: The (numerical) mark that was achieved
+required:
+  - module_pk
+  - ects
+  - mark

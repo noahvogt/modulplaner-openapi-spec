@@ -1,0 +1,58 @@
+type: object
+description: Enrolment status of a `Lecture Series`
+properties:
+  status:
+    description: If this enrolment is still active
+    type: string
+    oneOf:
+      - id: enrolled
+        const: enrolled
+        description: Currently enrolled, but the lectures have not yet started
+      - id: active
+        const: active
+        description: Enrolled and currently taking part
+      - id: completed
+        const: completed
+        description: Completed the
+      - id: cancelled
+        const: cancelled
+        description: The enrolment was cancelled
+      - id: failed
+        const: failed
+        description: The student failed the module
+  course_pk:
+    description: The governing course for this enrolment
+    type: number
+    format: i32
+  term_pk:
+    description: The term, in which this enrolment took place in
+    type: number
+    format: i32
+  ects:
+    description: The number of ECTS awarded
+    type: number
+    format: f32
+  mark:
+    description: The achieved mark
+    type: number
+    format: f32
+  module_pk:
+    description: The module, which the student enrolled in
+    type: number
+    format: i32
+  start_date:
+    description: When this enrolment started (UNIX timestamp in seconds)
+    type: number
+    format: i64
+  end_date:
+    description: When this enrolment ended (UNIX timestamp in seconds)
+    format: i64
+required:
+  - status
+  - course_pk
+  - term_pk
+  - ects
+  - mark
+  - module_pk
+  - start_date
+  - end_date

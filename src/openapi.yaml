@@ -45,3 +45,13 @@ paths:
     $ref: ./paths/assets/changelog.yaml
   /assets/semesters/{semester}/version/{version}/file/{file}:
     $ref: ./paths/assets/semesters/{semester}/versions/{version}/file.yaml
+
+  # Me
+  /me:
+    $ref: ./paths/api/me/index.yaml
+  # /me/personal-events:
+  #   $ref: ./paths/api/me/personal-events.yaml
+  # /me/favourites:
+  #   $ref: ./paths/api/me/favourites.yaml
+  # /me/plans:
+  #   $ref: ./paths/api/me/plans.yaml

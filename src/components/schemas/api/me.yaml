@@ -1,0 +1,41 @@
+type: object
+properties:
+  given_name:
+    type: string
+    description: Given/first name of the student
+  surname:
+    type: string
+    description: Surname of the student
+  cadastral_number:
+    type: integer
+    format: int64
+    description: Unique enrolment number for a student
+  credited_modules:
+    type: array
+    items:
+      $ref: ./me-module.yaml
+  gifted_credits:
+    type: array
+    items:
+      properties:
+        ects:
+          type: number
+          format: f32
+          description: The number of ECTS awarded
+        reason:
+          type: string
+          description: The reason for receiving the credits
+      required:
+        - ects
+        - reason
+  enrolments:
+    type: array
+    items:
+      $ref: ./me-enrolment.yaml
+required:
+  - given_name
+  - surname
+  - cadastral_number
+  - credited_modules
+  - gifted_credits
+  - enrolments
