@@ -1,0 +1,3 @@
+type: number
+format: f32
+description: The (numerical) mark that was achieved

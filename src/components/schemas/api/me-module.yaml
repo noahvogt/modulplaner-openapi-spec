@@ -2,18 +2,11 @@ type: object
 description: A simplified module that is tailored to the `/me` endpoints
 properties:
   module_pk:
-    type: number
-    format: i32
-    description: The module
-    example: an1
+    $ref: ../relations/module.yaml
   ects:
-    type: number
-    format: f32
-    description: How many ects were awarded
+    $ref: ../common/ects.yaml
   mark:
-    type: number
-    format: f32
-    description: The (numerical) mark that was achieved
+    $ref: ../common/mark.yaml
 required:
   - module_pk
   - ects

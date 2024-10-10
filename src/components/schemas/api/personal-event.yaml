@@ -1,0 +1,57 @@
+type: object
+description: A personal event entry for a single user
+properties:
+  term_pk:
+    $ref: ../relations/term.yaml
+  title:
+    description: The title of the personal event
+    type: string
+  location:
+    description: The location of the private event
+    type: string
+  description:
+    description: Any additional information / descriptions the user might want to add
+    type: string
+  travel_time_before:
+    description: How long we need to travel to get to our private event (in seconds)
+    type: integer
+    format: u16
+  travel_time_after:
+    description: How long we need to travel to get to back from our private event (in seconds)
+    type: integer
+    format: u16
+  start_time:
+    description: When the actual event starts (Unix timestamp in seconds)
+    type: integer
+    format: u64
+  end_time:
+    description: When the actual event ends (Unix timestamp in seconds)
+    type: integer
+    format: u64
+  repeat_every:
+    description: Repeat this event every n <repeat_unit>
+    type: integer
+    format: u8
+  repeat_unit:
+    description: The unit of how often to repeat this event
+    type: string
+    oneOf:
+      - id: once
+        const: once
+      - id: days
+        const: days
+      - id: weeks
+        const: weeks
+      - id: months
+        const: months
+required:
+  - term_pk
+  - title
+  - location
+  - description
+  - travel_time_before
+  - travel_time_after
+  - start_time
+  - end_time
+  - repeat_every
+  - repeat_unit

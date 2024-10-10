@@ -8,7 +8,7 @@ properties:
     description: Surname of the student
   cadastral_number:
     type: integer
-    format: int64
+    format: u64
     description: Unique enrolment number for a student
   credited_modules:
     type: array
@@ -19,12 +19,10 @@ properties:
     items:
       properties:
         ects:
-          type: number
-          format: f32
-          description: The number of ECTS awarded
+          $ref: ../common/ects.yaml
         reason:
           type: string
-          description: The reason for receiving the credits
+          description: A human readable reason for receiving the credits
       required:
         - ects
         - reason

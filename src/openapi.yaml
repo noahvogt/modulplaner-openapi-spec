@@ -49,8 +49,8 @@ paths:
   # Me
   /me:
     $ref: ./paths/api/me/index.yaml
-  # /me/personal-events:
-  #   $ref: ./paths/api/me/personal-events.yaml
+  /me/personal-events:
+    $ref: ./paths/api/me/personal-events.yaml
   # /me/favourites:
   #   $ref: ./paths/api/me/favourites.yaml
   # /me/plans:

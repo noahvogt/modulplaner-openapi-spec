@@ -1,0 +1,3 @@
+type: integer
+format: u32
+description: Relation to a module

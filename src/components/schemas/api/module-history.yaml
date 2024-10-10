@@ -18,11 +18,11 @@ items:
     from:
       description: Start time of the module, in seconds since midnight
       type: integer
-      format: int32
+      format: u32
     to:
       description: End time of the module, in seconds since midnight
       type: integer
-      format: int32
+      format: u32
     lecturers:
       description: List of lecturers teaching this module
       type: array
@@ -41,7 +41,7 @@ items:
       type: array
       items:
         type: integer
-        format: int16
+        format: u16
     pk:
       description: A unique ID for this module and the time it is taught
       type: string

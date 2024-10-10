@@ -1,5 +1,5 @@
 type: integer
-format: int8
+format: u8
 description: The various weekdays
 oneOf:
   - title: Monday
