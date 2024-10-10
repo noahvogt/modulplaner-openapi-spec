@@ -56,10 +56,10 @@ paths:
   /me:
     $ref: ./paths/api/me/index.yaml
 
-  /me/personal-events:
-    $ref: ./paths/api/me/personal-events/index.yaml
-  /me/personal-events/{event}:
-    $ref: ./paths/api/me/personal-events/{event}/index.yaml
+  /me/events:
+    $ref: ./paths/api/me/events/index.yaml
+  /me/events/{event}:
+    $ref: ./paths/api/me/events/{event}/index.yaml
 
   /me/favourites:
     $ref: ./paths/api/me/favourites/index.yaml

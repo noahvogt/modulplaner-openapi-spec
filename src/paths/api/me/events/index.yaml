@@ -8,10 +8,10 @@ get:
   security:
     - authRequired: []
   tags:
-    - Me/Personal Event
+    - Me/Event
   responses:
     "200":
-      $ref: ../../../../components/responses/api/me/personal-events/index-get-200.yaml
+      $ref: ../../../../components/responses/api/me/events/index-get-200.yaml
     "401":
       $ref: ../../../../components/responses/401.yaml
     "404":
@@ -26,7 +26,7 @@ post:
   security:
     - authRequired: []
   tags:
-    - Me/Personal Event
+    - Me/Event
   requestBody:
     required: true
     content:
@@ -35,7 +35,7 @@ post:
           $ref: "../../../../components/schemas/api/personal-event.yaml"
   responses:
     "200":
-      $ref: ../../../../components/responses/api/me/personal-events/index-post-200.yaml
+      $ref: ../../../../components/responses/api/me/events/index-post-200.yaml
     "401":
       $ref: ../../../../components/responses/401.yaml
     "404":

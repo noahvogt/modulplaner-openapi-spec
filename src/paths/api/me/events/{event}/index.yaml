@@ -10,10 +10,10 @@ get:
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:
-    - Me/Personal Event
+    - Me/Event
   responses:
     "200":
-      $ref: ../../../../../components/responses/api/me/personal-events/{event}/index-get-200.yaml
+      $ref: ../../../../../components/responses/api/me/events/{event}/index-get-200.yaml
     "401":
       $ref: ../../../../../components/responses/401.yaml
     "404":
@@ -31,7 +31,7 @@ put:
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:
-    - Me/Personal Event
+    - Me/Event
   requestBody:
     required: true
     content:
@@ -40,7 +40,7 @@ put:
           $ref: "../../../../../components/schemas/api/personal-event.yaml"
   responses:
     "200":
-      $ref: ../../../../../components/responses/api/me/personal-events/{event}/index-put-200.yaml
+      $ref: ../../../../../components/responses/api/me/events/{event}/index-put-200.yaml
     "401":
       $ref: ../../../../../components/responses/401.yaml
     "404":
@@ -58,7 +58,7 @@ delete:
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:
-    - Me/Personal Event
+    - Me/Event
   responses:
     "204":
       $ref: ../../../../../components/responses/204.yaml
