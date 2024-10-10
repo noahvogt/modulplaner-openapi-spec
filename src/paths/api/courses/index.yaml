@@ -1,0 +1,10 @@
+get:
+  operationId: GetCourses
+  summary: >-
+    A list of all courses
+  security: []
+  tags:
+    - Courses
+  responses:
+    "200":
+      $ref: ../../../components/responses/api/courses/index-get-200.yaml

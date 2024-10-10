@@ -1,0 +1,14 @@
+description: Single course entry
+type: object
+properties:
+  pk:
+    $ref: ../common/pk.yaml
+  school:
+    description: Name of the school
+    type: string
+  name:
+    description: Name of the course
+    type: string
+required:
+  - school
+  - name
