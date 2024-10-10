@@ -24,6 +24,8 @@ paths:
   # Lecturers
   /api/lecturers:
     $ref: ./paths/api/lecturers/index.yaml
+  /api/lecturers/{lecturer}:
+    $ref: ./paths/api/lecturers/{lecturer}/index.yaml
 
   # Courses
   /api/courses:

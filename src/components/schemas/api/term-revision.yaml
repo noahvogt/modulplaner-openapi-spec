@@ -1,6 +1,8 @@
 type: object
 description: A single change in the term plan revision, outlining the changes
 properties:
+  pk:
+    $ref: ../common/pk.yaml
   name:
     description: The name of the revision
     type: string

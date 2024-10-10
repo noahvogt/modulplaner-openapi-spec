@@ -1,37 +1,37 @@
-- short: aet1
+- pk: 1
+  short: aet1
   name: "Allgemeine Elektrotechnik 1 "
   courses:
-    - Elektro- und Informationstechnik
-    - Systemtechnik
-  module_pk: 6007771
+    - 1
+    - 2
+  internal_module_pk: 6007771
   module_related_pk:
-    - 6007771
+    - 6
   ects: 3
   marks:
-    - HN
-    - MSP
-    - SE
+    - overall_grade
+    - final_exam
+    - midterm_exams
   cat: Fachausbildung
   sub_cat: Fachgrundlagen
   dependencies:
     de:
-      - an1
+      - 5
     en: []
   enabling_modules:
     de:
-      - aet2
-      - msee
+      - 6
+      - 2
     en: []
-- short: ast1
+- pk: 2
+  short: ast1
   name: "Analoge Schaltungstechnik 1 "
-  courses: null
-  module_pk: null
-  module_related_pk: null
+  courses: []
+  internal_module_pk: null
+  module_related_pk: []
   ects: null
-  marks: null
+  marks: []
   cat: null
   sub_cat: null
   dependencies: {}
-  enabling_modules:
-    de: []
-    en: []
+  enabling_modules: {}

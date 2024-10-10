@@ -1,9 +1,14 @@
 type: object
-description: The dependencies of a single module, split by language.
+description: |
+  The dependencies of a single module, split by language.
+
+  The language splitting can be important, as some module might be taught in multiple
+  languages. Sometimes, the dependencies change, based on the spoken language.
 additionalProperties:
   description: |
     The language (as the key), in which the module has a dependency to (array values).
+
+    Names according to ISO 639 (set 1), 2 character long codes.
   type: array
   items:
-    description: The short module name
-    type: string
+    $ref: ../relations/module.yaml

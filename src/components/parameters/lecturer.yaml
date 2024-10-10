@@ -1,0 +1,6 @@
+name: lecturer
+in: path
+description: Lecturer
+required: true
+schema:
+  $ref: ../schemas/common/pk.yaml

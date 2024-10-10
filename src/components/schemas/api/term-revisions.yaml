@@ -1,6 +1,8 @@
 type: object
 description: Single term and all of its revisions
 properties:
+  pk:
+    $ref: ../common/pk.yaml
   term:
     description: Name of the term
     type: string
@@ -17,8 +19,9 @@ properties:
     description: The different revisions available for this term
     type: array
     items:
-      type: string
-      example: "einschr_1"
+      $ref: ./term-revision.yaml
 required:
   - term
+  - start_date
+  - end_date
   - revisions

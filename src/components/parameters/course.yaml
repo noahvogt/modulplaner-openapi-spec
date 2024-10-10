@@ -3,6 +3,4 @@ in: path
 description: Course PK
 required: true
 schema:
-  type: integer
-  format: u32
-  summary: PK of the course to fetch
+  $ref: ../schemas/common/pk.yaml

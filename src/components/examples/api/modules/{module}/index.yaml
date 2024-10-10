@@ -1,24 +1,25 @@
+pk: 3
 short: aet1
 name: "Allgemeine Elektrotechnik 1 "
 courses:
-  - Elektro- und Informationstechnik
-  - Systemtechnik
-module_pk: 6007771
+  - 1
+  - 2
+internal_module_pk: 6007771
 module_related_pk:
-  - 6007771
+  - 6007774
 ects: 3
 marks:
-  - HN
-  - MSP
-  - SE
+  - overall_grade
+  - final_exam
+  - midterm_exams
 cat: Fachausbildung
 sub_cat: Fachgrundlagen
 dependencies:
   de:
-    - an1
+    - 2
   en: []
 enabling_modules:
   de:
-    - aet2
-    - msee
+    - 4
+    - 5
   en: []

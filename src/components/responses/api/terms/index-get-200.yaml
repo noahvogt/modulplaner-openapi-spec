@@ -4,6 +4,6 @@ content:
     schema:
       type: array
       items:
-        $ref: ../../../schemas/api/term-revisions.yaml
+        $ref: ../../../schemas/api/term-revisions-overview.yaml
     example:
       $ref: ../../../examples/api/terms/index.yaml

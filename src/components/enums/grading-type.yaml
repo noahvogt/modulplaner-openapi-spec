@@ -1,12 +1,24 @@
 description: Types of grading
 type: string
 oneOf:
-  - title: HN
-    const: HN
-    description: TODO
-  - title: MSP
-    const: MSP
+  - title: Overall grade
+    const: overall_grade
+    description: An overall grade of the course
+  - title: Final exam
+    const: final_exam
     description: Final Exam
-  - title: SE
-    const: SE
-    description: TODO
+  - title: Midterm exams
+    const: midterm_exams
+    description: An exam, that is held in the middle of the term.
+  - title: Weekly exams
+    const: weekly_exams
+    description: An exam is held each week
+  - title: Report grading
+    const: report_grading
+    description: Reports are graded
+  - title: Homework grading
+    const: homework_grading
+    description: Homework is graded
+  - title: Presentation grading
+    const: presentation_grading
+    description: Presentations are graded

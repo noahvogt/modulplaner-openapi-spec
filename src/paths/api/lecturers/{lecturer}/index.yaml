@@ -1,0 +1,12 @@
+get:
+  operationId: GetLecturer
+  summary: >-
+    Get a single lecturer
+  security: []
+  parameters:
+    - $ref: ../../../../components/parameters/lecturer.yaml
+  tags:
+    - Courses
+  responses:
+    "200":
+      $ref: ../../../../components/responses/api/lecturers/{lecturer}/index-get-200.yaml

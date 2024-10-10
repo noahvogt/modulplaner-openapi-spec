@@ -2,11 +2,27 @@ term: 24FS
 start_date: 1728175749
 end_date: 1728375749
 revisions:
-  - korr_2
-  - korr_2_1
-  - korr_1
-  - einschr_3_1
-  - einschr_3
-  - einschr_2
-  - einschr_1
-  - prov_4a
+  - pk: 1
+    name: korr_2
+    changes: HTML-Changelog
+  - pk: 2
+    name: korr_2_1
+    changes: HTML-Changelog
+  - pk: 3
+    name: korr_1
+    changes: HTML-Changelog
+  - pk: 4
+    name: einschr_3_1
+    changes: HTML-Changelog
+  - pk: 5
+    name: einschr_3
+    changes: HTML-Changelog
+  - pk: 6
+    name: einschr_2
+    changes: HTML-Changelog
+  - pk: 7
+    name: einschr_1
+    changes: HTML-Changelog
+  - pk: 8
+    name: prov_4a
+    changes: HTML-Changelog
