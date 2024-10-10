@@ -1,6 +1,6 @@
 - short: aet1
   name: "Allgemeine Elektrotechnik 1 "
-  for_degrees:
+  courses:
     - Elektro- und Informationstechnik
     - Systemtechnik
   module_pk: 6007771
@@ -24,7 +24,7 @@
     en: []
 - short: ast1
   name: "Analoge Schaltungstechnik 1 "
-  for_degrees: null
+  courses: null
   module_pk: null
   module_related_pk: null
   ects: null

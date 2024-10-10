@@ -3,8 +3,8 @@ type: object
 properties:
   pk:
     $ref: ../common/pk.yaml
-  version_pk:
-    $ref: ../relations/term-version.yaml
+  revision_pk:
+    $ref: ../relations/term-revision.yaml
   name:
     description: A memorable name for this plan
     type: string
@@ -19,6 +19,6 @@ properties:
     items:
       $ref: ../relations/lecture-series.yaml
 required:
-  - version_pk
+  - revision_pk
   - name
   - selected_lecture_series

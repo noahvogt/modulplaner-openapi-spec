@@ -1,6 +1,6 @@
 short: aet1
 name: "Allgemeine Elektrotechnik 1 "
-for_degrees:
+courses:
   - Elektro- und Informationstechnik
   - Systemtechnik
 module_pk: 6007771

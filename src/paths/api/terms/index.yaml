@@ -1,0 +1,10 @@
+get:
+  operationId: GetTerms
+  summary: >-
+    Get a list of all the terms stored on this server
+  security: []
+  tags:
+    - Terms
+  responses:
+    "200":
+      $ref: ../../../components/responses/api/terms/index-get-200.yaml

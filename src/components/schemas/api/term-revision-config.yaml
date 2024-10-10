@@ -1,0 +1,66 @@
+type: object
+description: Revision specific configurations/additional information
+properties:
+  term:
+    description: Name of the term
+    type: string
+    example: HS24
+  revision:
+    description: Revision of the plan
+    type: string
+    example: einschr_3
+  export_date:
+    description: The date, when the revision of this plan was released.
+    format: dd.mm.yyyy HH:MM:SS
+    type: string
+    example: "17.06.2024 15:07:00"
+  parse_date:
+    description: The date, when the revision of this plan was parsed.
+    format: dd.mm.yyyy HH:MM:SS
+    type: string
+    example: "04.10.2024 17:45:10"
+  additional_files:
+    type: array
+    items:
+      type: object
+      properties:
+        title:
+          type: string
+          description: Display title of the file
+        file:
+          type: string
+          description: The file link / name
+        file_type:
+          type: string
+          description: Type of file
+          oneOf:
+            - title: Plan
+              const: plan
+              description: The main planning file / original data source
+            - title: Block
+              const: block
+              description: |
+                File / data source containing additional information about the block
+                lectures.
+            - title: Other
+              const: other
+              description: Any other kind of file that is relevant for planning
+        endpoint_type:
+          type: string
+          description: From which endpoint can the file be fetched form
+          oneOf:
+            - title: Internal term revision file
+              const: internal_term_revision
+            - title: External link
+              const: external_link
+      required:
+        - title
+        - file
+        - file_type
+        - endpoint_type
+required:
+  - term
+  - revision
+  - export_date
+  - parse_date
+  - additional_files

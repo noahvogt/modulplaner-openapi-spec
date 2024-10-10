@@ -1,16 +1,18 @@
 type: object
 description: Single lecturer
 properties:
+  pk:
+    $ref: ../common/pk.yaml
   short:
     description: A short name for the lecturer, that is unique
     type: string
   surname:
     description: The surname of the lecturer
     type: string
-  firstname:
-    description: The given name of a lecturer
+  first_name:
+    description: The first(given name of a lecturer
     type: string
 required:
   - short
   - surname
-  - firstname
+  - first_name

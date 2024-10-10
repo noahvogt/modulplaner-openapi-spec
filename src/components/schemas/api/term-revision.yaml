@@ -1,0 +1,12 @@
+type: object
+description: A single change in the term plan revision, outlining the changes
+properties:
+  name:
+    description: The name of the revision
+    type: string
+  changes:
+    description: A HTML string of the changes
+    type: string
+required:
+  - name
+  - changes

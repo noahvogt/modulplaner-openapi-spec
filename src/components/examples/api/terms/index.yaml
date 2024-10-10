@@ -1,0 +1,19 @@
+- term: 24HS
+  start_date: 1728175749
+  end_date: 1728375749
+  revisions:
+    - einschr_3
+    - einschr_2
+    - einschr_1
+- term: 24FS
+  start_date: 1728375750
+  end_date: 1728575749
+  revisions:
+    - korr_2
+    - korr_2_1
+    - korr_1
+    - einschr_3_1
+    - einschr_3
+    - einschr_2
+    - einschr_1
+    - prov_4a

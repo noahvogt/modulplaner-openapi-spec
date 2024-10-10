@@ -1,0 +1,24 @@
+type: object
+description: Single term and all of its revisions
+properties:
+  term:
+    description: Name of the term
+    type: string
+    example: "24HS"
+  start_date:
+    description: Date, when the term starts
+    type: integer
+    format: u64
+  end_date:
+    description: Date, when the term ends
+    type: integer
+    format: u64
+  revisions:
+    description: The different revisions available for this term
+    type: array
+    items:
+      type: string
+      example: "einschr_1"
+required:
+  - term
+  - revisions

@@ -1,0 +1,23 @@
+get:
+  operationId: GetTermRevisionFile
+  summary: >-
+    Retrieve a file for a specific term/revision.
+  security: []
+  tags:
+    - Assets
+    - Term Revision
+  parameters:
+    - $ref: ../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../components/parameters/revision.yaml
+    - name: file
+      in: path
+      description: File to retrieve
+      required: true
+      schema:
+        type: string
+        summary: Name of the file to be fetched from the server.
+  responses:
+    "200":
+      $ref: ../../../../../../components/responses/assets/terms/{term}/revisions/{revision}/file-get-200.yaml
+    "404":
+      $ref: ../../../../../../components/responses/404.yaml

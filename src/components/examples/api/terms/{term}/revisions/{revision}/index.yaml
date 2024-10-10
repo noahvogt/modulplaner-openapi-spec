@@ -1,0 +1,17 @@
+term: HS24
+revision: einschr_3
+export_date: 17.06.2024 15:07:00
+parse_date: 04.10.2024 17:45:10
+additional_files:
+  - title: lectures.pdf
+    file: lectures_HS24_einschr_3.pdf
+    file_type: plan
+    endpoint_type: internal_term_revision
+  - title: Lecturers.pdf
+    file: Lecturers_HS24_einschr_3.pdf
+    file_type: other
+    endpoint_type: internal_term_revision
+  - title: Something interesting
+    file: https://example.com
+    file_type: other
+    endpoint_type: external_link

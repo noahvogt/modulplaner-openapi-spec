@@ -1,0 +1,10 @@
+name: revision
+in: path
+description: Term revision PK
+required: true
+schema:
+  type:
+    - string
+    - integer
+  format: u32
+  summary: PK of the revision to fetch. To fetch the latest revision, use `latest`

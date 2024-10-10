@@ -1,10 +1,10 @@
 type: string
 description: Method, how the module is executed
 oneOf:
-  - title: Semester Weekly
-    const: semester_weekly
-    description: A semester module, that is taught on a weekly basis over a semester
-  - title: blockmodule
-    const: blockmodule
+  - title: term weekly
+    const: term_weekly
+    description: A term-based module, that is taught on a weekly basis over a single term.
+  - title: block
+    const: block
     description: |
-      A Block module, which is taught over a short timespan (less than a semester).
+      A block, which is taught over a short timespan (less than a term).

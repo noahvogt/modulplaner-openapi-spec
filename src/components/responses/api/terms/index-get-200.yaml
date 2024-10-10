@@ -1,0 +1,9 @@
+description: OK
+content:
+  application/json:
+    schema:
+      type: array
+      items:
+        $ref: ../../../schemas/api/term-revisions.yaml
+    example:
+      $ref: ../../../examples/api/terms/index.yaml

@@ -7,8 +7,8 @@ properties:
   name:
     description: Full name of the module
     type: string
-  for_degrees:
-    description: List of degrees, for which this module is meant.
+  courses:
+    description: List of courses, for which this module is meant.
     type:
       - array
       - "null"
@@ -64,7 +64,7 @@ properties:
 required:
   - short
   - name
-  - for_degrees
+  - courses
   - module_pk
   - module_related_pk
   - ects

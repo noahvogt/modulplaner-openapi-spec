@@ -1,13 +1,13 @@
-description: History of past executions of this module
+description: History of past lecture series of this module
 type: array
 items:
   type: object
   properties:
-    semester:
-      description: The semester this module took place in
+    term:
+      description: The term this module took place in
       type: string
-    version:
-      description: The version of the semester plan
+    revision:
+      description: The revision of the term plan
       type: string
     weekday:
       description: The weekday the module took place on
@@ -46,8 +46,8 @@ items:
       description: A unique ID for this module and the time it is taught
       type: string
   required:
-    - semester
-    - version
+    - term
+    - revision
     - weekday
     - class
     - from

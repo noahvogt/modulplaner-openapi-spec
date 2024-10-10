@@ -33,24 +33,24 @@ paths:
   /api/modules/{module}/history:
     $ref: ./paths/api/modules/{module}/history.yaml
 
-  # Semesters / Versions
-  /api/semesters:
-    $ref: ./paths/api/semesters/index.yaml
-  /api/semesters/{semester}:
-    $ref: ./paths/api/semesters/{semester}/index.yaml
-  /api/semesters/{semester}/versions:
-    $ref: ./paths/api/semesters/{semester}/versions/index.yaml
+  # Terms / Revisions
+  /api/terms:
+    $ref: ./paths/api/terms/index.yaml
+  /api/terms/{term}:
+    $ref: ./paths/api/terms/{term}/index.yaml
+  /api/terms/{term}/revisions:
+    $ref: ./paths/api/terms/{term}/revisions/index.yaml
 
-  /api/semesters/{semester}/versions/{version}:
-    $ref: ./paths/api/semesters/{semester}/versions/{version}/index.yaml
-  /api/semesters/{semester}/versions/{version}/classes:
-    $ref: ./paths/api/semesters/{semester}/versions/{version}/classes.yaml
+  /api/terms/{term}/revisions/{revision}:
+    $ref: ./paths/api/terms/{term}/revisions/{revision}/index.yaml
+  /api/terms/{term}/revisions/{revision}/lectures:
+    $ref: ./paths/api/terms/{term}/revisions/{revision}/lecture-series.yaml
 
   # Assets
   /assets/changelog:
     $ref: ./paths/assets/changelog.yaml
-  /assets/semesters/{semester}/version/{version}/file/{file}:
-    $ref: ./paths/assets/semesters/{semester}/versions/{version}/file.yaml
+  /assets/terms/{term}/revisions/{revision}/file/{file}:
+    $ref: ./paths/assets/terms/{term}/revisions/{revision}/file.yaml
 
   # Me
   /me:

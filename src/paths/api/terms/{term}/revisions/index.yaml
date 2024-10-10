@@ -1,0 +1,12 @@
+get:
+  operationId: GetTermChanges
+  summary: >-
+    A list of all changes between the revisions of this term.
+  security: []
+  parameters:
+    - $ref: ../../../../../components/parameters/term.yaml
+  tags:
+    - Term
+  responses:
+    "200":
+      $ref: ../../../../../components/responses/api/terms/{term}/revisions/index-get-200.yaml

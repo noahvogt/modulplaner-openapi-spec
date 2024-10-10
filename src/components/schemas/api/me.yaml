@@ -1,6 +1,8 @@
 type: object
 properties:
-  given_name:
+  pk:
+    $ref: ../common/pk.yaml
+  first_name:
     type: string
     description: Given/first name of the student
   surname:
@@ -31,7 +33,7 @@ properties:
     items:
       $ref: ./me-enrolment.yaml
 required:
-  - given_name
+  - first_name
   - surname
   - cadastral_number
   - credited_modules

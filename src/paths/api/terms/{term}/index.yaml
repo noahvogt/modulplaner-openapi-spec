@@ -1,0 +1,12 @@
+get:
+  operationId: GetSingleTerm
+  summary: >-
+    Get the information of a single term
+  security: []
+  parameters:
+    - $ref: ../../../../components/parameters/term.yaml
+  tags:
+    - Terms
+  responses:
+    "200":
+      $ref: ../../../../components/responses/api/terms/{term}/index-get-200.yaml

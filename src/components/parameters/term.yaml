@@ -1,0 +1,10 @@
+name: term
+in: path
+description: Term
+required: true
+schema:
+  type:
+    - string
+    - integer
+  format: u32
+  summary: PK of the term to fetch. To fetch the latest term, use `latest`

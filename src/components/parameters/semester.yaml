@@ -1,7 +1,0 @@
-name: semester
-in: path
-description: Semester
-required: true
-schema:
-  type: string
-  summary: Name of the semester. To fetch the latest semester, use `latest`

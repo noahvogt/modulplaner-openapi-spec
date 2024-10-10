@@ -1,0 +1,13 @@
+get:
+  operationId: GetTermRevisionConfig
+  summary: >-
+    Configuration/additional information for this term/revision.
+  security: []
+  tags:
+    - Term Revision
+  parameters:
+    - $ref: ../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../components/parameters/revision.yaml
+  responses:
+    "200":
+      $ref: ../../../../../../components/responses/api/terms/{term}/revisions/{revision}/index-get-200.yaml
