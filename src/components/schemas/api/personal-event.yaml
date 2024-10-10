@@ -1,6 +1,8 @@
 type: object
 description: A personal event entry for a single user
 properties:
+  pk:
+    $ref: ../common/pk.yaml
   term_pk:
     $ref: ../relations/term.yaml
   title:
@@ -8,18 +10,26 @@ properties:
     type: string
   location:
     description: The location of the private event
-    type: string
+    type:
+      - string
+      - "null"
+    default: "null"
   description:
     description: Any additional information / descriptions the user might want to add
-    type: string
+    type:
+      - string
+      - "null"
+    default: "null"
   travel_time_before:
     description: How long we need to travel to get to our private event (in seconds)
     type: integer
     format: u16
+    default: 0
   travel_time_after:
     description: How long we need to travel to get to back from our private event (in seconds)
     type: integer
     format: u16
+    default: 0
   start_time:
     description: When the actual event starts (Unix timestamp in seconds)
     type: integer
@@ -32,9 +42,11 @@ properties:
     description: Repeat this event every n <repeat_unit>
     type: integer
     format: u8
+    default: 0
   repeat_unit:
     description: The unit of how often to repeat this event
     type: string
+    default: once
     oneOf:
       - id: once
         const: once
@@ -47,11 +59,5 @@ properties:
 required:
   - term_pk
   - title
-  - location
-  - description
-  - travel_time_before
-  - travel_time_after
   - start_time
   - end_time
-  - repeat_every
-  - repeat_unit

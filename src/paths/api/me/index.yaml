@@ -1,14 +1,13 @@
 get:
   operationId: GetMe
   summary: >-
-    Get information about myself.
-
+    Get information about myself. [OPTIONAL]
+  description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security: []
   tags:
     - Me
-    - Optional
   responses:
     "200":
       $ref: ../../../components/responses/api/me/index-get-200.yaml

@@ -1,0 +1,65 @@
+get:
+  operationId: GetFavourite
+  summary: >-
+    Get a single personal favourite. [OPTIONAL]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security: []
+  parameters:
+    - $ref: ../../../../../components/parameters/me-favourite.yaml
+  tags:
+    - Me/Favourites
+  responses:
+    "200":
+      $ref: ../../../../../components/responses/api/me/favourites/{favourite}/index-get-200.yaml
+    "401":
+      $ref: ../../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../../components/responses/404.yaml
+
+put:
+  operationId: PutFavourite
+  summary: >-
+    Update a personal event. [OPTIONAL]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security: []
+  parameters:
+    - $ref: ../../../../../components/parameters/me-favourite.yaml
+  tags:
+    - Me/Favourites
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: "../../../../../components/schemas/api/favourite.yaml"
+  responses:
+    "200":
+      $ref: ../../../../../components/responses/api/me/favourites/{favourite}/index-put-200.yaml
+    "401":
+      $ref: ../../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../../components/responses/404.yaml
+
+delete:
+  operationId: DeleteFavourite
+  summary: >-
+    Delete a personal event. [OPTIONAL]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security: []
+  parameters:
+    - $ref: ../../../../../components/parameters/me-favourite.yaml
+  tags:
+    - Me/Favourites
+  responses:
+    "204":
+      $ref: ../../../../../components/responses/204.yaml
+    "401":
+      $ref: ../../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../../components/responses/404.yaml

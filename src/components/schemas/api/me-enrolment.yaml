@@ -36,6 +36,7 @@ properties:
     format: u64
   end_date:
     description: When this enrolment ended (UNIX timestamp in seconds)
+    type: integer
     format: u64
 required:
   - status

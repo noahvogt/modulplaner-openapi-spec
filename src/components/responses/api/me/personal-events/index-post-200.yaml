@@ -1,0 +1,8 @@
+description: OK
+content:
+  application/json:
+    schema:
+      $ref: ../../../../schemas/api/personal-event.yaml
+    # TODO
+    # example:
+    #   $ref: ../../../../examples/api/me/personal-events.yaml

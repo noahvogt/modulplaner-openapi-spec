@@ -1,0 +1,9 @@
+description: A single user favourite module
+type: object
+properties:
+  pk:
+    $ref: ../common/pk.yaml
+  module_pk:
+    $ref: ../relations/module.yaml
+required:
+  - module_pk

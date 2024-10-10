@@ -1,0 +1,40 @@
+get:
+  operationId: GetFavourites
+  summary: >-
+    Get a list of favourites. [OPTIONAL]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security: []
+  tags:
+    - Me/Favourites
+  responses:
+    "200":
+      $ref: ../../../../components/responses/api/me/favourites/index-get-200.yaml
+    "401":
+      $ref: ../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../components/responses/404.yaml
+post:
+  operationId: PostFavourites
+  summary: >-
+    Create a new favourite. [OPTIONAL]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security: []
+  tags:
+    - Me/Favourites
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: "../../../../components/schemas/api/favourite.yaml"
+  responses:
+    "200":
+      $ref: ../../../../components/responses/api/me/favourites/index-post-200.yaml
+    "401":
+      $ref: ../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../components/responses/404.yaml

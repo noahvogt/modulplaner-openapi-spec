@@ -1,0 +1,8 @@
+name: event
+in: path
+description: Event
+required: true
+schema:
+  type: integer
+  format: u32
+  summary: PK of an event

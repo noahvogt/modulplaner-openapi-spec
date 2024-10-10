@@ -1,0 +1,10 @@
+description: OK
+content:
+  application/json:
+    schema:
+      type: array
+      items:
+        $ref: ../../../../schemas/api/personal-event.yaml
+    # TODO
+    # example:
+    #   $ref: ../../../../examples/api/me/personal-events.yaml
