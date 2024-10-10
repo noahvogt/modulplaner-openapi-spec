@@ -10,7 +10,7 @@ get:
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:
-    - Me/Event
+    - Me / Event
   responses:
     "200":
       $ref: ../../../../../components/responses/api/me/events/{event}/index-get-200.yaml
@@ -31,7 +31,7 @@ put:
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:
-    - Me/Event
+    - Me / Event
   requestBody:
     required: true
     content:
@@ -58,7 +58,7 @@ delete:
   parameters:
     - $ref: ../../../../../components/parameters/me-event.yaml
   tags:
-    - Me/Event
+    - Me / Event
   responses:
     "204":
       $ref: ../../../../../components/responses/204.yaml

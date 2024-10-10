@@ -4,7 +4,7 @@ get:
     Configuration/additional information for this term/revision.
   security: []
   tags:
-    - Term Revision
+    - Term / Revision
   parameters:
     - $ref: ../../../../../../components/parameters/term.yaml
     - $ref: ../../../../../../components/parameters/revision.yaml

@@ -8,7 +8,7 @@ get:
   security:
     - authRequired: []
   tags:
-    - Me/Plans
+    - Me / Plans
   responses:
     "200":
       $ref: ../../../../components/responses/api/me/plans/index-get-200.yaml
@@ -26,7 +26,7 @@ post:
   security:
     - authRequired: []
   tags:
-    - Me/Plans
+    - Me / Plans
   requestBody:
     required: true
     content:
