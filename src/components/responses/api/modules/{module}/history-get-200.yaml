@@ -2,6 +2,8 @@ description: OK
 content:
   application/json:
     schema:
-      $ref: ../../../../schemas/api/module-history.yaml
+      type: array
+      items:
+        $ref: ../../../../schemas/api/lecture-series.yaml
     example:
       $ref: ../../../../examples/api/modules/{module}/history.yaml

@@ -1,32 +1,36 @@
-- weekday: 0
-  from: 29700
-  to: 64800
+- pk: 1
+  revision_pk: 1
+  weekday: 0
+  starts: 29700
+  ends: 64800
   class: 1Da
   name: dummy
   rooms:
     - 5.3B51
   lecturers:
-    - Cur
-  teaching_type: on_site
+    - 14
+  lecture_type: on_site
   module_execution_method: term_weekly
   pages:
     - 1
-  course: Data Science
+  course_pk: 2
   part_of_other_classes: []
-  pk: 1Da-dummy-0-29700-64800
-- weekday: 1
-  from: 29700
-  to: 36000
+  dates: []
+- pk: 2
+  revision_pk: 1
+  weekday: 1
+  starts: 29700
+  ends: 36000
   class: 1Da
   name: eda
   rooms:
     - 5.3B51
   lecturers:
-    - Ped
-  teaching_type: on_site
+    - 10
+  lecture_type: on_site
   module_execution_method: term_weekly
   pages:
     - 1
-  course: Data Science
+  course_pk: 2
   part_of_other_classes: []
-  pk: 1Da-eda-1-29700-36000
+  dates: []
