@@ -15,6 +15,11 @@ cspell-filenames:
 lint:
 	cd src; redocly lint openapi.yaml
 
-preview-docs:
+bundle:
 	cd src; redocly bundle openapi.yaml -o ../out/openapi.json
+
+preview-docs: bundle
 	docker run -p 8080:8080 -e SWAGGER_JSON=/out/openapi.json -e DOC_EXPANSION=none -v $(PWD)/out:/out swaggerapi/swagger-ui
+
+preview-docs-redocly: bundle
+	docker run -p 8080:80 -e SPEC_URL=/out/openapi.json -v $(PWD)/out:/usr/share/nginx/html/out redocly/redoc
