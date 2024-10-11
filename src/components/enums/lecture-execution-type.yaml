@@ -1,10 +1,11 @@
-type: string
 description: Method, how the module is executed
+type: integer
+format: u8
 oneOf:
   - title: term weekly
-    const: term_weekly
+    const: 0
     description: A term-based module, that is taught on a weekly basis over a single term.
   - title: block
-    const: block
+    const: 1
     description: |
       A block, which is taught over a short timespan (less than a term).

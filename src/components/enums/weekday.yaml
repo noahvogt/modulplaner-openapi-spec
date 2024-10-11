@@ -1,6 +1,6 @@
+description: The various weekdays
 type: integer
 format: u8
-description: The various weekdays
 oneOf:
   - title: Monday
     const: 0

@@ -8,14 +8,14 @@ data:
     ends: 54600
     lecturers:
       - 12
-    lecture_type: on_site
+    lecture_type: 0
     rooms:
       - "4.417"
     pages:
       - 3
     dates: []
     course_pk: 1
-    module_execution_method: term_weekly
+    module_execution_method: 0
   - pk: 651
     name: oop1
     revision_pk: 16
@@ -25,11 +25,11 @@ data:
     ends: 42300
     lecturers:
       - 12
-    lecture_type: on_site
+    lecture_type: 0
     rooms:
       - "4.427"
     pages:
       - 4
     dates: []
     course_pk: 1
-    module_execution_method: term_weekly
+    module_execution_method: 0

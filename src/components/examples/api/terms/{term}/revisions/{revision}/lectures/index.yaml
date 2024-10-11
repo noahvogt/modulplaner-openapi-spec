@@ -10,8 +10,8 @@ data:
       - 5.3B51
     lecturers:
       - 14
-    lecture_type: on_site
-    module_execution_method: term_weekly
+    lecture_type: 0
+    module_execution_method: 0
     pages:
       - 1
     course_pk: 2
@@ -28,8 +28,8 @@ data:
       - 5.3B51
     lecturers:
       - 10
-    lecture_type: on_site
-    module_execution_method: term_weekly
+    lecture_type: 0
+    module_execution_method: 0
     pages:
       - 1
     course_pk: 2

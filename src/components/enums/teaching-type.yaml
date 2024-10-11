@@ -1,20 +1,21 @@
-type: string
 description: Various types of teaching types/locations
+type: integer
+format: u8
 oneOf:
   - title: On Site
-    const: on_site
+    const: 0
     description: Only taught on site
   - title: Online
-    const: online
+    const: 1
     description: Exclusively taught online
   - title: Hybrid
-    const: hybrid
+    const: 2
     description: Both on site and online
   - title: External
-    const: external
+    const: 3
     description: Taught at an external location.
   - title: Flipped Classroom
-    const: flipped_classroom
+    const: 4
     description: |
       Both on site and online, where the students learn at home and come back with
       questions

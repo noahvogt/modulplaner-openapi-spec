@@ -9,9 +9,9 @@ module_related_pk:
   - 6007774
 ects: 3
 marks:
-  - overall_grade
-  - final_exam
-  - midterm_exams
+  - 1
+  - 2
+  - 6
 cat: Fachausbildung
 sub_cat: Fachgrundlagen
 dependencies:
