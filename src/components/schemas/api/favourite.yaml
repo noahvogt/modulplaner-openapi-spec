@@ -4,6 +4,6 @@ properties:
   pk:
     $ref: ../common/pk.yaml
   module_pk:
-    $ref: ../relations/module.yaml
+    $ref: ../relations/module-pk.yaml
 required:
   - module_pk

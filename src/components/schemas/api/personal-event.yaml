@@ -4,7 +4,7 @@ properties:
   pk:
     $ref: ../common/pk.yaml
   term_pk:
-    $ref: ../relations/term.yaml
+    $ref: ../relations/term-pk.yaml
   title:
     description: The title of the personal event
     type: string

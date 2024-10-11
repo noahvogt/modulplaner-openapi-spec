@@ -1,0 +1,68 @@
+get:
+  operationId: GetTermRevisionAssetDownload
+  summary: >-
+    Get the asset information
+  security: []
+  tags:
+    - Terms / Revisions / Assets
+  parameters:
+    - $ref: ../../../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../../../components/parameters/revision.yaml
+    - $ref: ../../../../../../../../components/parameters/asset.yaml
+  responses:
+    "200":
+      $ref: ../../../../../../../../components/responses/api/terms/{term}/revisions/{revision}/assets/{asset}/index-get-200.yaml
+    "404":
+      $ref: ../../../../../../../../components/responses/404.yaml
+
+put:
+  operationId: PutTermRevisionAsset
+  summary: >-
+    Update an asset. [OPTIONAL:Management]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security:
+    - authRequired: []
+  parameters:
+    - $ref: ../../../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../../../components/parameters/revision.yaml
+    - $ref: ../../../../../../../../components/parameters/asset.yaml
+  tags:
+    - Terms / Revisions / Assets
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: "../../../../../../../../components/schemas/api/term-revision-asset.yaml"
+  responses:
+    "200":
+      $ref: ../../../../../../../../components/responses/api/terms/{term}/revisions/{revision}/lectures/{lecture}/index-put-200.yaml
+    "401":
+      $ref: ../../../../../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../../../../../components/responses/404.yaml
+
+delete:
+  operationId: DeleteTermRevisionAsset
+  summary: >-
+    Delete an asset. [OPTIONAL:Management]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security:
+    - authRequired: []
+  parameters:
+    - $ref: ../../../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../../../components/parameters/revision.yaml
+    - $ref: ../../../../../../../../components/parameters/asset.yaml
+  tags:
+    - Terms / Revisions / Assets
+  responses:
+    "204":
+      $ref: ../../../../../../../../components/responses/204.yaml
+    "401":
+      $ref: ../../../../../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../../../../../components/responses/404.yaml

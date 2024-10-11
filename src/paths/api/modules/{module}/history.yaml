@@ -10,3 +10,5 @@ get:
   responses:
     "200":
       $ref: ../../../../components/responses/api/modules/{module}/history-get-200.yaml
+    "404":
+      $ref: ../../../../components/responses/404.yaml

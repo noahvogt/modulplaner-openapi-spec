@@ -1,0 +1,43 @@
+get:
+  operationId: GetTermRevisionLectures
+  summary: >-
+    A list of all lectures for this term/revision.
+  security: []
+  tags:
+    - Terms / Revisions / Lectures
+  parameters:
+    - $ref: ../../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../../components/parameters/revision.yaml
+  responses:
+    "200":
+      $ref: ../../../../../../../components/responses/api/terms/{term}/revisions/{revision}/lectures/index-get-200.yaml
+    "404":
+      $ref: ../../../../../../../components/responses/404.yaml
+
+post:
+  operationId: PostTermRevisionLecture
+  summary: >-
+    Create a new terms revisions lecture. [OPTIONAL:Management]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security:
+    - authRequired: []
+  parameters:
+    - $ref: ../../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../../components/parameters/revision.yaml
+  tags:
+    - Terms / Revisions / Lectures
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: "../../../../../../../components/schemas/api/lecture-series.yaml"
+  responses:
+    "200":
+      $ref: ../../../../../../../components/responses/api/terms/{term}/revisions/{revision}/lectures/index-post-200.yaml
+    "401":
+      $ref: ../../../../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../../../../components/responses/404.yaml

@@ -4,7 +4,7 @@ properties:
   pk:
     $ref: ../common/pk.yaml
   revision_pk:
-    $ref: ../relations/term-revision.yaml
+    $ref: ../relations/term-revision-pk.yaml
   name:
     description: A memorable name for this plan
     type: string
@@ -17,7 +17,7 @@ properties:
   selected_lecture_series:
     type: array
     items:
-      $ref: ../relations/lecture-series.yaml
+      $ref: ../relations/lecture-series-pk.yaml
 required:
   - revision_pk
   - name

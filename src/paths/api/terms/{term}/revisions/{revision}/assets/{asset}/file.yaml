@@ -1,0 +1,38 @@
+get:
+  operationId: GetTermRevisionAssetFile
+  summary: >-
+    Download an asset for a specific term/revision.
+  description: >-
+    The download should not be forced upon the user, but simply stream the file.
+  security: []
+  tags:
+    - Terms / Revisions / Assets
+  parameters:
+    - $ref: ../../../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../../../components/parameters/revision.yaml
+    - $ref: ../../../../../../../../components/parameters/asset.yaml
+  responses:
+    "200":
+      $ref: ../../../../../../../../components/responses/api/terms/{term}/revisions/{revision}/assets/{asset}/file-get-200.yaml
+    "404":
+      $ref: ../../../../../../../../components/responses/404.yaml
+
+post:
+  operationId: PostTermRevisionAssetFile
+  summary: >-
+    Upload an asset for a specific term/revision. [OPTIONAL:Management]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security: []
+  tags:
+    - Terms / Revisions / Assets
+  parameters:
+    - $ref: ../../../../../../../../components/parameters/term.yaml
+    - $ref: ../../../../../../../../components/parameters/revision.yaml
+    - $ref: ../../../../../../../../components/parameters/asset.yaml
+  responses:
+    "200":
+      $ref: ../../../../../../../../components/responses/204.yaml
+    "404":
+      $ref: ../../../../../../../../components/responses/404.yaml

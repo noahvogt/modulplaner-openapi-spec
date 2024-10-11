@@ -1,0 +1,8 @@
+description: OK
+content:
+  application/json:
+    schema:
+      $ref: ../../../../../schemas/api/term-revision.yaml
+    # TODO
+    # example:
+    #   $ref: ../../../../../examples/api/terms/{term}/revisions/index.yaml

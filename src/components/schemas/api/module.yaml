@@ -17,7 +17,7 @@ properties:
     type: array
     default: []
     items:
-      $ref: ../relations/course.yaml
+      $ref: ../relations/course-pk.yaml
   internal_module_pk:
     description: The internal unique module ID number of the university.
     type:
@@ -30,7 +30,7 @@ properties:
     type: array
     default: []
     items:
-      $ref: ../relations/module.yaml
+      $ref: ../relations/module-pk.yaml
   ects:
     description: The number of ECTS this module awards upon completion.
     type:

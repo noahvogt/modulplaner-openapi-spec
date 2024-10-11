@@ -49,16 +49,25 @@ paths:
   /api/terms/{term}/revisions:
     $ref: ./paths/api/terms/{term}/revisions/index.yaml
 
+  # Terms / Revisions / Lectures
   /api/terms/{term}/revisions/{revision}:
     $ref: ./paths/api/terms/{term}/revisions/{revision}/index.yaml
   /api/terms/{term}/revisions/{revision}/lectures:
-    $ref: ./paths/api/terms/{term}/revisions/{revision}/lecture-series.yaml
+    $ref: ./paths/api/terms/{term}/revisions/{revision}/lectures/index.yaml
+  /api/terms/{term}/revisions/{revision}/lectures/{lecture}:
+    $ref: ./paths/api/terms/{term}/revisions/{revision}/lectures/{lecture}/index.yaml
+
+  # Terms / Revisions / assets
+  /api/terms/{term}/revisions/{revision}/assets:
+    $ref: ./paths/api/terms/{term}/revisions/{revision}/assets/index.yaml
+  /api/terms/{term}/revisions/{revision}/assets/{asset}:
+    $ref: ./paths/api/terms/{term}/revisions/{revision}/assets/{asset}/index.yaml
+  /api/terms/{term}/revisions/{revision}/assets/{asset}/file:
+    $ref: ./paths/api/terms/{term}/revisions/{revision}/assets/{asset}/file.yaml
 
   # Assets
   /assets/changelog:
     $ref: ./paths/assets/changelog.yaml
-  /assets/terms/{term}/revisions/{revision}/file/{file}:
-    $ref: ./paths/assets/terms/{term}/revisions/{revision}/file.yaml
 
   # Me
   /me:

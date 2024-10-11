@@ -1,0 +1,6 @@
+name: lecture
+in: path
+description: Lecture
+required: true
+schema:
+  $ref: ../schemas/common/pk.yaml

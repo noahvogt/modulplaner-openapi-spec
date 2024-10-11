@@ -11,4 +11,4 @@ additionalProperties:
     Names according to ISO 639 (set 1), 2 character long codes.
   type: array
   items:
-    $ref: ../relations/module.yaml
+    $ref: ../relations/module-pk.yaml

@@ -8,3 +8,28 @@ get:
   responses:
     "200":
       $ref: ../../../components/responses/api/terms/index-get-200.yaml
+
+post:
+  operationId: PostTerm
+  summary: >-
+    Create a new term. [OPTIONAL:Management]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security:
+    - authRequired: []
+  tags:
+    - Terms
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: "../../../components/schemas/api/term.yaml"
+  responses:
+    "200":
+      $ref: ../../../components/responses/api/terms/index-post-200.yaml
+    "401":
+      $ref: ../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../components/responses/404.yaml

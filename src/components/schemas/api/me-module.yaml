@@ -2,7 +2,7 @@ type: object
 description: A simplified module that is tailored to the `/me` endpoints
 properties:
   module_pk:
-    $ref: ../relations/module.yaml
+    $ref: ../relations/module-pk.yaml
   ects:
     $ref: ../common/ects.yaml
   mark:

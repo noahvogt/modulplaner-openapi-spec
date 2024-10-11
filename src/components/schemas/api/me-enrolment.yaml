@@ -21,15 +21,15 @@ properties:
         const: failed
         description: The student failed the module
   course_pk:
-    $ref: ../relations/course.yaml
+    $ref: ../relations/course-pk.yaml
   term_pk:
-    $ref: ../relations/term.yaml
+    $ref: ../relations/term-pk.yaml
   ects:
     $ref: ../common/ects.yaml
   mark:
     $ref: ../common/mark.yaml
   module_pk:
-    $ref: ../relations/module.yaml
+    $ref: ../relations/module-pk.yaml
   start_date:
     description: When this enrolment started (UNIX timestamp in seconds)
     type: integer

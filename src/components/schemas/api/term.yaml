@@ -1,0 +1,21 @@
+type: object
+description: Single term and all of its revisions
+properties:
+  pk:
+    $ref: ../common/pk.yaml
+  term:
+    description: Name of the term
+    type: string
+    example: "24HS"
+  start_date:
+    description: Date, when the term starts
+    type: integer
+    format: u64
+  end_date:
+    description: Date, when the term ends
+    type: integer
+    format: u64
+required:
+  - term
+  - start_date
+  - end_date

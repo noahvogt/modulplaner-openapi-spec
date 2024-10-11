@@ -4,7 +4,7 @@ properties:
   pk:
     $ref: ../common/pk.yaml
   revision_pk:
-    $ref: ../relations/term-revision.yaml
+    $ref: ../relations/term-revision-pk.yaml
   weekday:
     description: The weekday the module took place on
     $ref: ../../enums/weekday.yaml
@@ -32,7 +32,7 @@ properties:
     description: List of lecturers teaching this module
     type: array
     items:
-      $ref: ../relations/lecturer.yaml
+      $ref: ../relations/lecturer-pk.yaml
   lecture_type:
     $ref: ../../enums/teaching-type.yaml
   module_execution_method:
@@ -46,7 +46,7 @@ properties:
       type: integer
       format: u16
   course_pk:
-    $ref: ../relations/course.yaml
+    $ref: ../relations/course-pk.yaml
   part_of_other_classes:
     description: List of other classes, where this module is also taught
     type: array

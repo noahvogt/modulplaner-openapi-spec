@@ -10,7 +10,10 @@ module planner can be used on a static website, or also be integrated into a ser
 is connected to a database.
 
 When the Modulplaner is set to be hosted on a static site, the endpoints marked with
-`[OPTIONAL]` can not be reached.
+`[OPTIONAL:*]` can not be reached.
+
+- `[OPTIONAL:Storage]`: Storage endpoints for the users/students
+- `[OPTIONAL:Management]`: management endpoints for administrators
 
 
 ## Authentication
@@ -51,19 +54,25 @@ represents which endpoints should require authentication when implementing a ser
 - `Version`: If a `revision` is meant instead.
 
 
-### Types used
+## Types used
 
-The numeric fields have an additional `format` tag assigned:
+The numeric fields have an additional `format` tag assigned.
 
+### Unsigned
+
+- `u…`: Unsigned … bit
 - `u8`: Unsigned 8 bit (0 - 255)
 - `u16`: Unsigned 16 bit (0 - 65'535)
-- `u…`: Unsigned … bit
 
 
+### Signed
+
+- `i…`: Signed … bit
 - `i8`: Signed 8 bit (-128 - 127)
 - `i16`: Signed 16 bit (-32'768 - 32'767)
-- `i…`: Signed … bit
 
+
+### Floating
 
 - `f32`: 32 bit floating point number
 - `f64`: 64 bit floating point number

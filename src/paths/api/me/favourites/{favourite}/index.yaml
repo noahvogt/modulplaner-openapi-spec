@@ -1,7 +1,7 @@
 get:
   operationId: GetFavourite
   summary: >-
-    Get a single personal favourite. [OPTIONAL]
+    Get a single personal favourite. [OPTIONAL:Storage]
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
@@ -22,7 +22,7 @@ get:
 put:
   operationId: PutFavourite
   summary: >-
-    Update a personal favourite. [OPTIONAL]
+    Update a personal favourite. [OPTIONAL:Storage]
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
@@ -49,7 +49,7 @@ put:
 delete:
   operationId: DeleteFavourite
   summary: >-
-    Delete a personal favourite. [OPTIONAL]
+    Delete a personal favourite. [OPTIONAL:Storage]
   description: >-
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!

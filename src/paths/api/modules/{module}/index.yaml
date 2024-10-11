@@ -10,3 +10,54 @@ get:
   responses:
     "200":
       $ref: ../../../../components/responses/api/modules/{module}/index-get-200.yaml
+    "404":
+      $ref: ../../../../components/responses/404.yaml
+
+put:
+  operationId: PutModule
+  summary: >-
+    Update a module. [OPTIONAL:Management]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security:
+    - authRequired: []
+  parameters:
+    - $ref: ../../../../components/parameters/module.yaml
+  tags:
+    - Modules
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: "../../../../components/schemas/api/module.yaml"
+  responses:
+    "200":
+      $ref: ../../../../components/responses/api/modules/{module}/index-put-200.yaml
+    "401":
+      $ref: ../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../components/responses/404.yaml
+
+delete:
+  operationId: DeleteModule
+  summary: >-
+    Delete a module. [OPTIONAL:Management]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security:
+    - authRequired: []
+  parameters:
+    - $ref: ../../../../components/parameters/module.yaml
+  tags:
+    - Modules
+  responses:
+    "204":
+      $ref: ../../../../components/responses/204.yaml
+    # TODO: What about dependencies?
+    "401":
+      $ref: ../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../components/responses/404.yaml

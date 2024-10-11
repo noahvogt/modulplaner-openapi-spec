@@ -1,0 +1,6 @@
+name: asset
+in: path
+description: Asset
+required: true
+schema:
+  $ref: ../schemas/common/pk.yaml

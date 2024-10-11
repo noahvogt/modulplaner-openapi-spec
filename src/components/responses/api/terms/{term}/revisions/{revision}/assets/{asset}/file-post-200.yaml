@@ -1,4 +1,5 @@
 description: OK
 content:
   application/octet-stream:
-    example: ""
+    type: string
+    format: binary

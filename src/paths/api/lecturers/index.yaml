@@ -8,3 +8,27 @@ get:
   responses:
     "200":
       $ref: ../../../components/responses/api/lecturers/index-get-200.yaml
+post:
+  operationId: PostLecturer
+  summary: >-
+    Create a new lecturer. [OPTIONAL:Management]
+  description: >-
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security:
+    - authRequired: []
+  tags:
+    - Lecturers
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: "../../../components/schemas/api/lecturer.yaml"
+  responses:
+    "200":
+      $ref: ../../../components/responses/api/lecturers/index-post-200.yaml
+    "401":
+      $ref: ../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../components/responses/404.yaml
