@@ -20,6 +20,32 @@ servers:
   - url: http://localhost:8080
     description: localhost
 
+tags:
+  - name: Lecturers
+    description: Get details about the available lecturers
+  - name: Courses
+    description: Get details about the available courses / degree programs
+  - name: Modules
+    description: Get details about the modules and their past lecture series
+  - name: Terms
+    description: Get details about the terms / semesters
+  - name: Terms / Revisions
+    description: Get details about the terms / planning revisions
+  - name: Terms / Revisions / Lectures
+    description: Get the available lectures for a specific term / revision
+  - name: Terms / Revisions / Assets
+    description: Get the available assets for a specific term / revision
+  - name: Assets
+    description: Additional, global assets
+  - name: Me
+    description: Additional information about the currently logged in user
+  - name: Me / Events
+    description: Personal event by the currently logged in user
+  - name: Me / Favourites
+    description: Personal favourites by the currently logged in user
+  - name: Me / Plans
+    description: Personal plans by the currently logged in user
+
 paths:
   # Lecturers
   /api/lecturers:

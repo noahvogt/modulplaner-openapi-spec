@@ -17,4 +17,4 @@ lint:
 
 preview-docs:
 	cd src; redocly bundle openapi.yaml -o ../out/openapi.json
-	docker run -p 8080:8080 -e SWAGGER_JSON=/out/openapi.json -v $(PWD)/out:/out swaggerapi/swagger-ui
+	docker run -p 8080:8080 -e SWAGGER_JSON=/out/openapi.json -e DOC_EXPANSION=none -v $(PWD)/out:/out swaggerapi/swagger-ui

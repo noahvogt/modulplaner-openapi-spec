@@ -4,7 +4,7 @@ get:
     Configuration/additional information for this term/revision.
   security: []
   tags:
-    - Terms / Revision
+    - Terms / Revisions
   parameters:
     - $ref: ../../../../../../components/parameters/term.yaml
     - $ref: ../../../../../../components/parameters/revision.yaml
@@ -27,7 +27,7 @@ put:
     - $ref: ../../../../../../components/parameters/term.yaml
     - $ref: ../../../../../../components/parameters/revision.yaml
   tags:
-    - Terms / Revision
+    - Terms / Revisions
   requestBody:
     required: true
     content:
@@ -55,7 +55,7 @@ delete:
     - $ref: ../../../../../../components/parameters/term.yaml
     - $ref: ../../../../../../components/parameters/revision.yaml
   tags:
-    - Terms / Revision
+    - Terms / Revisions
   responses:
     "204":
       $ref: ../../../../../../components/responses/204.yaml
