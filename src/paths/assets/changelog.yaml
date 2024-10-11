@@ -1,6 +1,6 @@
 get:
   operationId: GetChangelog
-  summary: >-
+  summary: |
     HTML Changelog of the modulplaner frontend
   security: []
   tags:

@@ -1,8 +1,8 @@
 get:
   operationId: GetTermRevisionAssetFile
-  summary: >-
+  summary: |
     Download an asset for a specific term/revision.
-  description: >-
+  description: |
     The download should not be forced upon the user, but simply stream the file.
   security: []
   tags:
@@ -19,9 +19,9 @@ get:
 
 post:
   operationId: PostTermRevisionAssetFile
-  summary: >-
+  summary: |
     Upload an asset for a specific term/revision. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security: []

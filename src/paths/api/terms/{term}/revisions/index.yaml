@@ -1,6 +1,6 @@
 get:
   operationId: GetTermRevisions
-  summary: >-
+  summary: |
     A list of all changes between the revisions of this term.
   security: []
   parameters:
@@ -15,9 +15,9 @@ get:
 
 post:
   operationId: PostTermRevision
-  summary: >-
+  summary: |
     Create a new term. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

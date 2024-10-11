@@ -1,6 +1,6 @@
 get:
   operationId: GetTerms
-  summary: >-
+  summary: |
     Get a list of all the terms stored on this server
   security: []
   tags:
@@ -11,9 +11,9 @@ get:
 
 post:
   operationId: PostTerm
-  summary: >-
+  summary: |
     Create a new term. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

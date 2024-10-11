@@ -1,6 +1,6 @@
 get:
   operationId: GetCourse
-  summary: >-
+  summary: |
     Get a single course
   security: []
   parameters:
@@ -15,9 +15,9 @@ get:
 
 put:
   operationId: PutCourse
-  summary: >-
+  summary: |
     Update a course. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -42,9 +42,9 @@ put:
 
 delete:
   operationId: DeleteCourse
-  summary: >-
+  summary: |
     Delete a course. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

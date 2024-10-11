@@ -1,0 +1,17 @@
+description: The unit of how often to repeat
+type: integer
+format: u8
+default: once
+oneOf:
+  - title: once
+    const: 0
+    description: Never repeat (one off)
+  - title: days
+    const: 1
+    description: Repeat every day
+  - title: weeks
+    const: 2
+    description: Repeat every week
+  - title: months
+    const: 3
+    description: Repeat every month

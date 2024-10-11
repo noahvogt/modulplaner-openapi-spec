@@ -1,6 +1,6 @@
 get:
   operationId: GetTermRevisionLecture
-  summary: >-
+  summary: |
     Get s single terms revisions lecture
   security: []
   tags:
@@ -17,9 +17,9 @@ get:
 
 put:
   operationId: PutTermRevisionLecture
-  summary: >-
+  summary: |
     Update a terms revisions lecture. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -46,9 +46,9 @@ put:
 
 delete:
   operationId: DeleteTermRevisionLecture
-  summary: >-
+  summary: |
     Delete a term. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

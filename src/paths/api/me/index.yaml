@@ -1,8 +1,8 @@
 get:
   operationId: GetMe
-  summary: >-
+  summary: |
     Get information about myself. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

@@ -2,7 +2,7 @@ data:
   - name: prov_5
     changes: <p>Initialversion</p>
   - name: einschr_1
-    changes: >-
+    changes: |
       <p>Seit der letzten Version hat's neben diversen Raum- und
       Dozierenden-Änderungen folgende Anpassungen gegeben:</p>
 

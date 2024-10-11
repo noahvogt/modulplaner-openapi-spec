@@ -1,6 +1,6 @@
 get:
   operationId: GetModules
-  summary: >-
+  summary: |
     All available modules and additional information.
   security: []
   tags:
@@ -10,9 +10,9 @@ get:
       $ref: ../../../components/responses/api/modules/index-get-200.yaml
 post:
   operationId: PostModule
-  summary: >-
+  summary: |
     Create a new module. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

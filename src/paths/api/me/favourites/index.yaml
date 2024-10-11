@@ -1,8 +1,8 @@
 get:
   operationId: GetFavourites
-  summary: >-
+  summary: |
     Get a list of personal favourites. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -18,9 +18,9 @@ get:
       $ref: ../../../../components/responses/404.yaml
 post:
   operationId: PostFavourites
-  summary: >-
+  summary: |
     Create a new personal favourite. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

@@ -2,7 +2,7 @@ description: OK
 content:
   application/json:
     schema:
-      $ref: ../../../../../schemas/api/personal-event.yaml
+      $ref: ../../../../../schemas/api/user-event.yaml
     # TODO
     # example:
     #   $ref: ../../../../../examples/api/me/events.yaml

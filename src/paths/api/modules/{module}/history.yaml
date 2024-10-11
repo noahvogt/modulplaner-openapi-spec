@@ -1,6 +1,6 @@
 get:
   operationId: GetModuleHistory
-  summary: >-
+  summary: |
     History of a single module
   security: []
   parameters:

@@ -15,7 +15,7 @@ properties:
   credited_modules:
     type: array
     items:
-      $ref: ./me-module.yaml
+      $ref: ./user-module.yaml
   gifted_credits:
     type: array
     items:
@@ -31,7 +31,7 @@ properties:
   enrolments:
     type: array
     items:
-      $ref: ./me-enrolment.yaml
+      $ref: ./user-enrolment.yaml
 required:
   - first_name
   - surname

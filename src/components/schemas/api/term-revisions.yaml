@@ -3,7 +3,7 @@ description: Single term and all of its revisions
 properties:
   pk:
     $ref: ../common/pk.yaml
-  term:
+  name:
     description: Name of the term
     type: string
     example: "24HS"
@@ -21,7 +21,7 @@ properties:
     items:
       $ref: ./term-revision.yaml
 required:
-  - term
+  - name
   - start_date
   - end_date
   - revisions

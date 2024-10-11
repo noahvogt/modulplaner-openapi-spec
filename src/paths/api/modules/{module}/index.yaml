@@ -1,6 +1,6 @@
 get:
   operationId: GetSingleModule
-  summary: >-
+  summary: |
     Get the information about a single module
   security: []
   parameters:
@@ -15,9 +15,9 @@ get:
 
 put:
   operationId: PutModule
-  summary: >-
+  summary: |
     Update a module. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -42,9 +42,9 @@ put:
 
 delete:
   operationId: DeleteModule
-  summary: >-
+  summary: |
     Delete a module. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

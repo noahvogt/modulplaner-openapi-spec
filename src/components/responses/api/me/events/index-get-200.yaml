@@ -7,7 +7,7 @@ content:
         data:
           type: array
           items:
-            $ref: ../../../../schemas/api/personal-event.yaml
+            $ref: ../../../../schemas/api/user-event.yaml
     # TODO
     # example:
     #   $ref: ../../../../examples/api/me/events.yaml

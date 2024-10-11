@@ -1,6 +1,6 @@
 get:
   operationId: GetTermRevisionAssets
-  summary: >-
+  summary: |
     Retrieve a list of all assets for a specific term/revision.
   security: []
   tags:
@@ -16,9 +16,9 @@ get:
 
 post:
   operationId: PostTermRevisionAsset
-  summary: >-
+  summary: |
     Upload a new asset for a specific term/revision. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

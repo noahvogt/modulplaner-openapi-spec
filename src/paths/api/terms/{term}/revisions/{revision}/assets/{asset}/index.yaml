@@ -1,6 +1,6 @@
 get:
   operationId: GetTermRevisionAssetDownload
-  summary: >-
+  summary: |
     Get the asset information
   security: []
   tags:
@@ -17,9 +17,9 @@ get:
 
 put:
   operationId: PutTermRevisionAsset
-  summary: >-
+  summary: |
     Update an asset. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -46,9 +46,9 @@ put:
 
 delete:
   operationId: DeleteTermRevisionAsset
-  summary: >-
+  summary: |
     Delete an asset. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

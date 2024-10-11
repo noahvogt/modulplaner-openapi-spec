@@ -1,14 +1,14 @@
 get:
   operationId: GetPlan
-  summary: >-
+  summary: |
     Get a single plan. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
     - authRequired: []
   parameters:
-    - $ref: ../../../../../components/parameters/me-plan.yaml
+    - $ref: ../../../../../components/parameters/user-plan.yaml
   tags:
     - Me / Plans
   responses:
@@ -21,15 +21,15 @@ get:
 
 put:
   operationId: PutPlan
-  summary: >-
+  summary: |
     Update a personal plan. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
     - authRequired: []
   parameters:
-    - $ref: ../../../../../components/parameters/me-plan.yaml
+    - $ref: ../../../../../components/parameters/user-plan.yaml
   tags:
     - Me / Plans
   requestBody:
@@ -37,7 +37,7 @@ put:
     content:
       application/json:
         schema:
-          $ref: "../../../../../components/schemas/api/plan.yaml"
+          $ref: "../../../../../components/schemas/api/user-plan.yaml"
   responses:
     "200":
       $ref: ../../../../../components/responses/api/me/plans/{plan}/index-put-200.yaml
@@ -48,15 +48,15 @@ put:
 
 delete:
   operationId: DeletePlan
-  summary: >-
+  summary: |
     Delete a personal plan. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
     - authRequired: []
   parameters:
-    - $ref: ../../../../../components/parameters/me-plan.yaml
+    - $ref: ../../../../../components/parameters/user-plan.yaml
   tags:
     - Me / Plans
   responses:

@@ -9,8 +9,9 @@ rooms:
   - 5.3B51
 lecturers:
   - 14
-lecture_type: 0
-module_execution_method: 0
+lecture_series_type: 0
+lecture_execution_methods:
+  - 0
 pages:
   - 1
 course_pk: 2

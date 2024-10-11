@@ -1,6 +1,6 @@
 get:
   operationId: GetLecturer
-  summary: >-
+  summary: |
     Get a single lecturer
   security: []
   parameters:
@@ -15,9 +15,9 @@ get:
 
 put:
   operationId: PutLecturer
-  summary: >-
+  summary: |
     Update a lecturer. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -42,9 +42,9 @@ put:
 
 delete:
   operationId: DeleteLecturer
-  summary: >-
+  summary: |
     Delete a lecturer. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

@@ -1,6 +1,6 @@
 get:
   operationId: GetTermRevisionLectures
-  summary: >-
+  summary: |
     A list of all lectures for this term/revision.
   security: []
   tags:
@@ -16,9 +16,9 @@ get:
 
 post:
   operationId: PostTermRevisionLecture
-  summary: >-
+  summary: |
     Create a new terms revisions lecture. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

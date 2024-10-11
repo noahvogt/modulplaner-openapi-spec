@@ -1,6 +1,6 @@
 get:
   operationId: GetLecturers
-  summary: >-
+  summary: |
     A list of all the lecturers.
   security: []
   tags:
@@ -10,9 +10,9 @@ get:
       $ref: ../../../components/responses/api/lecturers/index-get-200.yaml
 post:
   operationId: PostLecturer
-  summary: >-
+  summary: |
     Create a new lecturer. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

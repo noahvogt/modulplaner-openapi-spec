@@ -1,8 +1,8 @@
 get:
   operationId: GetPlans
-  summary: >-
+  summary: |
     Get a list of personal plans. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -18,9 +18,9 @@ get:
       $ref: ../../../../components/responses/404.yaml
 post:
   operationId: PostPlan
-  summary: >-
+  summary: |
     Create a new personal plan. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -32,7 +32,7 @@ post:
     content:
       application/json:
         schema:
-          $ref: "../../../../components/schemas/api/plan.yaml"
+          $ref: "../../../../components/schemas/api/user-plan.yaml"
   responses:
     "200":
       $ref: ../../../../components/responses/api/me/plans/index-post-200.yaml

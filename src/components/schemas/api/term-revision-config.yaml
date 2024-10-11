@@ -1,10 +1,8 @@
 type: object
 description: Revision specific configurations/additional information
 properties:
-  term:
-    description: Name of the term
-    type: string
-    example: HS24
+  term_pk:
+    $ref: ../relations/term-pk.yaml
   revision:
     description: Revision of the plan
     type: string
@@ -59,7 +57,7 @@ properties:
         - file_type
         - endpoint_type
 required:
-  - term
+  - term_pk
   - revision
   - export_date
   - parse_date

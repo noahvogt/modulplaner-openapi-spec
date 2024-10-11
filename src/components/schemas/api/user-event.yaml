@@ -22,14 +22,18 @@ properties:
     default: null
   travel_time_before:
     description: How long we need to travel to get to our private event (in seconds)
-    type: integer
+    type:
+      - integer
+      - "null"
     format: u16
-    default: 0
+    default: null
   travel_time_after:
     description: How long we need to travel to get to back from our private event (in seconds)
-    type: integer
+    type:
+      - integer
+      - "null"
     format: u16
-    default: 0
+    default: null
   start_time:
     description: When the actual event starts (Unix timestamp in seconds)
     type: integer
@@ -44,18 +48,7 @@ properties:
     format: u8
     default: 0
   repeat_unit:
-    description: The unit of how often to repeat this event
-    type: string
-    default: once
-    oneOf:
-      - id: once
-        const: once
-      - id: days
-        const: days
-      - id: weeks
-        const: weeks
-      - id: months
-        const: months
+    $ref: ../../enums/repeat-unit.yaml
 required:
   - term_pk
   - title

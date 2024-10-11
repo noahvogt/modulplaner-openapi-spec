@@ -1,6 +1,6 @@
 get:
   operationId: GetTermRevision
-  summary: >-
+  summary: |
     Configuration/additional information for this term/revision.
   security: []
   tags:
@@ -16,9 +16,9 @@ get:
 
 put:
   operationId: PutTermRevision
-  summary: >-
+  summary: |
     Update a terms revision. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -44,9 +44,9 @@ put:
 
 delete:
   operationId: DeleteTermRevision
-  summary: >-
+  summary: |
     Delete a term. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

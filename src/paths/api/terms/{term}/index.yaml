@@ -1,6 +1,6 @@
 get:
   operationId: GetSingleTerm
-  summary: >-
+  summary: |
     Get the information of a single term
   security: []
   parameters:
@@ -15,9 +15,9 @@ get:
 
 put:
   operationId: PutTerm
-  summary: >-
+  summary: |
     Update a term. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
@@ -42,9 +42,9 @@ put:
 
 delete:
   operationId: DeleteTerm
-  summary: >-
+  summary: |
     Delete a term. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:

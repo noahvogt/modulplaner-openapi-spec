@@ -1,14 +1,14 @@
 get:
   operationId: GetFavourite
-  summary: >-
+  summary: |
     Get a single personal favourite. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
     - authRequired: []
   parameters:
-    - $ref: ../../../../../components/parameters/me-favourite.yaml
+    - $ref: ../../../../../components/parameters/user-favourite.yaml
   tags:
     - Me / Favourites
   responses:
@@ -21,15 +21,15 @@ get:
 
 put:
   operationId: PutFavourite
-  summary: >-
+  summary: |
     Update a personal favourite. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
     - authRequired: []
   parameters:
-    - $ref: ../../../../../components/parameters/me-favourite.yaml
+    - $ref: ../../../../../components/parameters/user-favourite.yaml
   tags:
     - Me / Favourites
   requestBody:
@@ -48,15 +48,15 @@ put:
 
 delete:
   operationId: DeleteFavourite
-  summary: >-
+  summary: |
     Delete a personal favourite. [OPTIONAL:Storage]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
     - authRequired: []
   parameters:
-    - $ref: ../../../../../components/parameters/me-favourite.yaml
+    - $ref: ../../../../../components/parameters/user-favourite.yaml
   tags:
     - Me / Favourites
   responses:

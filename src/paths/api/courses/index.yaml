@@ -1,6 +1,6 @@
 get:
   operationId: GetCourses
-  summary: >-
+  summary: |
     A list of all courses
   security: []
   tags:
@@ -10,9 +10,9 @@ get:
       $ref: ../../../components/responses/api/courses/index-get-200.yaml
 post:
   operationId: PostCourse
-  summary: >-
+  summary: |
     Create a new course. [OPTIONAL:Management]
-  description: >-
+  description: |
     **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
     requires a server running!
   security:
