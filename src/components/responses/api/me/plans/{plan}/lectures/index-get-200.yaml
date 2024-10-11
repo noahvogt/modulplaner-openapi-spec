@@ -1,0 +1,13 @@
+description: OK
+content:
+  application/json:
+    schema:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            $ref: ../../../../../../schemas/relations/lecture-series-pk.yaml
+    # TODO
+    # example:
+    #   $ref: ../../../../../examples/api/me/plans/index.yaml

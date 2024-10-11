@@ -1,0 +1,20 @@
+get:
+  operationId: GetPlanLectures
+  summary: |
+    Get a list of the lectures PK for a personal plan. [OPTIONAL:Storage]
+  description: |
+    **THIS IS AN OPTIONAL ENDPOINT**: This endpoint might not be implemented, as it
+    requires a server running!
+  security:
+    - authRequired: []
+  parameters:
+    - $ref: ../../../../../../components/parameters/user-plan.yaml
+  tags:
+    - Me / Plans / Lectures
+  responses:
+    "200":
+      $ref: ../../../../../../components/responses/api/me/plans/{plan}/lectures/index-get-200.yaml
+    "401":
+      $ref: ../../../../../../components/responses/401.yaml
+    "404":
+      $ref: ../../../../../../components/responses/404.yaml

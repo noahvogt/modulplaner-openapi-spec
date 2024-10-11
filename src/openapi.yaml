@@ -165,3 +165,7 @@ paths:
     $ref: ./paths/api/me/plans/index.yaml
   /me/plans/{plan}:
     $ref: ./paths/api/me/plans/{plan}/index.yaml
+  /me/plans/{plan}/lectures:
+    $ref: ./paths/api/me/plans/{plan}/lectures/index.yaml
+  /me/plans/{plan}/lectures/{lecture}:
+    $ref: ./paths/api/me/plans/{plan}/lectures/{lecture}/index.yaml
