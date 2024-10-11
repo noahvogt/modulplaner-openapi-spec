@@ -70,4 +70,4 @@ properties:
     $ref: ./module-dependency.yaml
     default: {}
 required:
-  - short
+  - name
