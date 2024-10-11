@@ -45,13 +45,13 @@ properties:
     default: []
     items:
       $ref: ../../enums/grading-type.yaml
-  cat:
+  category:
     description: Category of module (Context, Specialization, basic education, …).
     type:
       - string
       - "null"
     default: null
-  sub_cat:
+  sub_category:
     description: |
       Sub-category of the module (business administration, subject supplement,
       specialization).

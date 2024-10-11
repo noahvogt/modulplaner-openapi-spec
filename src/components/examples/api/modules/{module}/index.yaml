@@ -12,8 +12,8 @@ marks:
   - 1
   - 2
   - 6
-cat: Fachausbildung
-sub_cat: Fachgrundlagen
+category: Fachausbildung
+sub_category: Fachgrundlagen
 dependencies:
   de:
     - 2

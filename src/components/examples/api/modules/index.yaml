@@ -13,8 +13,8 @@ data:
       - 1
       - 2
       - 6
-    cat: Fachausbildung
-    sub_cat: Fachgrundlagen
+    category: Fachausbildung
+    sub_category: Fachgrundlagen
     dependencies:
       de:
         - 5
@@ -32,7 +32,7 @@ data:
     module_related_pk: []
     ects: null
     marks: []
-    cat: null
-    sub_cat: null
+    category: null
+    sub_category: null
     dependencies: {}
     enabling_modules: {}
