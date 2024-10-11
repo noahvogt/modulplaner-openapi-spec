@@ -2,9 +2,12 @@ description: OK
 content:
   application/json:
     schema:
-      type: array
-      items:
-        $ref: ../../../../schemas/api/personal-event.yaml
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            $ref: ../../../../schemas/api/personal-event.yaml
     # TODO
     # example:
     #   $ref: ../../../../examples/api/me/events.yaml

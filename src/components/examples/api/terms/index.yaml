@@ -1,6 +1,7 @@
-- term: 24HS
-  start_date: 1728175749
-  end_date: 1728375749
-- term: 24FS
-  start_date: 1728375750
-  end_date: 1728575749
+data:
+  - term: 24HS
+    start_date: 1728175749
+    end_date: 1728375749
+  - term: 24FS
+    start_date: 1728375750
+    end_date: 1728575749

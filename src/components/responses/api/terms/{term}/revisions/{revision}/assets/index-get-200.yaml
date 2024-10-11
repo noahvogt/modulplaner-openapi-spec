@@ -2,9 +2,12 @@ description: OK
 content:
   application/json:
     schema:
-      type: array
-      items:
-        $ref: ../../../../../../../schemas/api/term-revision-asset.yaml
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            $ref: ../../../../../../../schemas/api/term-revision-asset.yaml
     # TODO
     # example:
     #   $ref: ../../../../../../../../examples/api/terms/{term}/revisions/{revision}/assets/{asset}/index-put.yaml

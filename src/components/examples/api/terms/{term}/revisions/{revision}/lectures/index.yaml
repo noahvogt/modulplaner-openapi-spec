@@ -1,36 +1,37 @@
-- pk: 1
-  revision_pk: 1
-  weekday: 0
-  starts: 29700
-  ends: 64800
-  class: 1Da
-  name: dummy
-  rooms:
-    - 5.3B51
-  lecturers:
-    - 14
-  lecture_type: on_site
-  module_execution_method: term_weekly
-  pages:
-    - 1
-  course_pk: 2
-  part_of_other_classes: []
-  dates: []
-- pk: 2
-  revision_pk: 1
-  weekday: 1
-  starts: 29700
-  ends: 36000
-  class: 1Da
-  name: eda
-  rooms:
-    - 5.3B51
-  lecturers:
-    - 10
-  lecture_type: on_site
-  module_execution_method: term_weekly
-  pages:
-    - 1
-  course_pk: 2
-  part_of_other_classes: []
-  dates: []
+data:
+  - pk: 1
+    revision_pk: 1
+    weekday: 0
+    starts: 29700
+    ends: 64800
+    class: 1Da
+    name: dummy
+    rooms:
+      - 5.3B51
+    lecturers:
+      - 14
+    lecture_type: on_site
+    module_execution_method: term_weekly
+    pages:
+      - 1
+    course_pk: 2
+    part_of_other_classes: []
+    dates: []
+  - pk: 2
+    revision_pk: 1
+    weekday: 1
+    starts: 29700
+    ends: 36000
+    class: 1Da
+    name: eda
+    rooms:
+      - 5.3B51
+    lecturers:
+      - 10
+    lecture_type: on_site
+    module_execution_method: term_weekly
+    pages:
+      - 1
+    course_pk: 2
+    part_of_other_classes: []
+    dates: []

@@ -2,8 +2,11 @@ description: OK
 content:
   application/json:
     schema:
-      type: array
-      items:
-        $ref: ../../../../schemas/api/lecture-series.yaml
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            $ref: ../../../../schemas/api/lecture-series.yaml
     example:
       $ref: ../../../../examples/api/modules/{module}/history.yaml

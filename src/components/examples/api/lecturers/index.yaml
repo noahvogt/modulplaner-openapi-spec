@@ -1,6 +1,7 @@
-- short: rabh
-  surname: Racquel
-  first_name: Bharath
-- short: rudu
-  surname: Ruuben
-  first_name: Dunyasha
+data:
+  - short: rabh
+    surname: Racquel
+    first_name: Bharath
+  - short: rudu
+    surname: Ruuben
+    first_name: Dunyasha

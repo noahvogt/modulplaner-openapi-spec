@@ -1,34 +1,35 @@
-- pk: 5
-  name: oop1
-  revision_pk: 15
-  weekday: 1
-  class: 1Ia
-  starts: 45900
-  ends: 54600
-  lecturers:
-    - 12
-  lecture_type: on_site
-  rooms:
-    - "4.417"
-  pages:
-    - 3
-  dates: []
-  course_pk: 1
-  module_execution_method: term_weekly
-- pk: 651
-  name: oop1
-  revision_pk: 16
-  weekday: 1
-  class: 1Ib
-  starts: 33000
-  ends: 42300
-  lecturers:
-    - 12
-  lecture_type: on_site
-  rooms:
-    - "4.427"
-  pages:
-    - 4
-  dates: []
-  course_pk: 1
-  module_execution_method: term_weekly
+data:
+  - pk: 5
+    name: oop1
+    revision_pk: 15
+    weekday: 1
+    class: 1Ia
+    starts: 45900
+    ends: 54600
+    lecturers:
+      - 12
+    lecture_type: on_site
+    rooms:
+      - "4.417"
+    pages:
+      - 3
+    dates: []
+    course_pk: 1
+    module_execution_method: term_weekly
+  - pk: 651
+    name: oop1
+    revision_pk: 16
+    weekday: 1
+    class: 1Ib
+    starts: 33000
+    ends: 42300
+    lecturers:
+      - 12
+    lecture_type: on_site
+    rooms:
+      - "4.427"
+    pages:
+      - 4
+    dates: []
+    course_pk: 1
+    module_execution_method: term_weekly
