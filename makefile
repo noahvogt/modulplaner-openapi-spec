@@ -26,8 +26,10 @@ bundle:
 
 .PHONY: preview-docs
 preview-docs: bundle
-	docker run --rm -p 8080:8080 -e SWAGGER_JSON=/out/openapi.json -e DOC_EXPANSION=none -v $(PWD)/out:/out swaggerapi/swagger-ui
+	@echo "\n\nServer Running at: http://localhost:8080/"
+	@docker run --rm -p 8080:8080 -e SWAGGER_JSON=/out/openapi.json -e DOC_EXPANSION=none -v $(PWD)/out:/out swaggerapi/swagger-ui > /dev/null 2>&1
 
 .PHONY: preview-docs-redocly
 preview-docs-redocly: bundle
-	docker run --rm -p 8080:80 -e SPEC_URL=/out/openapi.json -v $(PWD)/out:/usr/share/nginx/html/out redocly/redoc
+	@echo "\n\nServer Running at: http://localhost:8080/"
+	@docker run --rm -p 8080:80 -e SPEC_URL=/out/openapi.json -v $(PWD)/out:/usr/share/nginx/html/out redocly/redoc > /dev/null 2>&1
