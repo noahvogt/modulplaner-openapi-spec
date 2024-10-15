@@ -8,9 +8,10 @@ plugins:
 
   - - "@semantic-release/git"
     - assets:
-        - "src/openapi.yaml"
-        - "CHANGELOG.md"
-      message: "chore(release): ${nextRelease.version}\n\n${nextRelease.notes}"
+      - "CHANGELOG.md"
+      message: "chore(release): ${nextRelease.version} [CI SKIP]\n\n${nextRelease.notes}"
+
+  - "@saithodev/semantic-release-gitea"
 
 tagFormat: "${version}"
 branches:
