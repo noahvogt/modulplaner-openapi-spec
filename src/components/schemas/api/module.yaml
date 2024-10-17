@@ -24,7 +24,7 @@ properties:
       - integer
       - "null"
     default: null
-    format: u32
+    format: i32
   module_related_pk:
     description: Related modules
     type: array

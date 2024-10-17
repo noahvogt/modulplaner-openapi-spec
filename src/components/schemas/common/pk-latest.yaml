@@ -1,7 +1,7 @@
 description: PK of the to fetch. To fetch the most up-to-date entry, use `latest`
 oneOf:
   - type: integer
-    format: u32
+    format: i32
   - type: string
     oneOf:
       - id: latest
