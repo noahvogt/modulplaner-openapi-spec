@@ -26,8 +26,8 @@ post:
         schema:
           $ref: "../../../components/schemas/api/lecturer.yaml"
   responses:
-    "200":
-      $ref: ../../../components/responses/api/lecturers/index-post-200.yaml
+    "201":
+      $ref: ../../../components/responses/api/lecturers/index-post-201.yaml
     "401":
       $ref: ../../../components/responses/401.yaml
     "404":
